@@ -317,6 +317,7 @@
     - [Fetch Refspecs](#fetch-refspecs)
   - [Remotes](#remotes)
   - [Git Ignore](#git-ignore)
+
 </details>
 
 # Getting Started

@@ -1,11 +1,93 @@
+<details>
+  <summary>Table of Contents</summary>
+
+- [Communication](#communication)
+- [Automated Developer Setup](#automated-developer-setup)
+- [Manual Developer Setup](#manual-developer-setup)
+  - [Obtaining Sources](#obtaining-sources)
+    - [Repositories](#repositories)
+      - [EGit](#egit)
+      - [JGit](#jgit)
+      - [EGit GitHub Integration](#egit-github-integration)
+  - [Development IDE Configuration](#development-ide-configuration)
+    - [Tools](#tools)
+    - [Java Requirements](#java-requirements)
+    - [Dependencies](#dependencies)
+- [Running EGit from Eclipse](#running-egit-from-eclipse)
+- [Builds](#builds)
+  - [JGit](#jgit-1)
+  - [EGit](#egit-1)
+  - [Mailing Lists](#mailing-lists)
+  - [Maven Build](#maven-build)
+  - [Dependencies and License Check](#dependencies-and-license-check)
+  - [JGit Bazel Build](#jgit-bazel-build)
+  - [Updating build version](#updating-build-version)
+  - [FindBugs and PMD](#findbugs-and-pmd)
+  - [Checking for JGit API Changes using API Baseline](#checking-for-jgit-api-changes-using-api-baseline)
+  - [Signing and Publishing](#signing-and-publishing)
+  - [Creating a release](#creating-a-release)
+    - [Release Notes](#release-notes)
+    - [New and Noteworthy](#new-and-noteworthy)
+  - [Contribution to Release Train](#contribution-to-release-train)
+- [Documentation](#documentation)
+  - [JGit](#jgit-2)
+  - [EGit](#egit-2)
+- [Tests](#tests)
+  - [JGit Unit Tests](#jgit-unit-tests)
+  - [JGit HTTP Tests](#jgit-http-tests)
+  - [EGit Core Tests](#egit-core-tests)
+  - [EGit UI Tests](#egit-ui-tests)
+    - [During Maven Build](#during-maven-build)
+  - [Auxilary testing tools](#auxilary-testing-tools)
+- [Bugs](#bugs)
+  - [Links](#links)
+    - [Filing Bugs](#filing-bugs)
+      - [How to file bugs](#how-to-file-bugs)
+      - [File a bug](#file-a-bug)
+      - [File a bug for a vulnerability](#file-a-bug-for-a-vulnerability)
+- [Website](#website)
+- [Contributing Patches](#contributing-patches)
+  - [Using Gerrit](#using-gerrit)
+    - [User Account](#user-account)
+    - [Login to GerritHub and OAuth access to GitHub](#login-to-gerrithub-and-oauth-access-to-github)
+    - [SSH Keys](#ssh-keys)
+    - [Legal Paperwork](#legal-paperwork)
+    - [Doing Code Reviews with Gerrit](#doing-code-reviews-with-gerrit)
+    - [Using Gerrit with git command line](#using-gerrit-with-git-command-line)
+    - [Using Gerrit with EGit](#using-gerrit-with-egit)
+  - [Granularity of Changes](#granularity-of-changes)
+    - [Branches](#branches)
+  - [Coding standards](#coding-standards)
+    - [Braces for one-line statements](#braces-for-one-line-statements)
+    - [Removing trailing whitespace](#removing-trailing-whitespace)
+    - [Use of the "final" modifier](#use-of-the-final-modifier)
+  - [Commit message guidelines](#commit-message-guidelines)
+  - [License Header](#license-header)
+  - [Copyright](#copyright)
+  - [Test before submitting](#test-before-submitting)
+- [Gerrit Code Review Cheatsheet](#gerrit-code-review-cheatsheet)
+  - [Install the commit-msg hook in your repository](#install-the-commit-msg-hook-in-your-repository)
+  - [To create a new change](#to-create-a-new-change)
+  - [To update an existing change with a new commit](#to-update-an-existing-change-with-a-new-commit)
+  - [To compare bulk diffs using Git](#to-compare-bulk-diffs-using-git)
+  - [Trigger Jenkins build for a change](#trigger-jenkins-build-for-a-change)
+  - [To approve a change](#to-approve-a-change)
+  - [To add a reviewer](#to-add-a-reviewer)
+  - [Code Review](#code-review)
+  - [Submission Guidelines](#submission-guidelines)
+- [Tips \& Tricks](#tips--tricks)
+  - [Class Loading Issues](#class-loading-issues)
+
+</details>
+
 # Communication
 
-| Channel                    | JGit                                                                                                      | EGit                                                                                                      |
-|----------------------------|-----------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
-| Developer Mailing List     | [JGit developer mailing list](https://dev.eclipse.org/mailman/listinfo/jgit-dev)                          | [EGit developer mailing list](https://dev.eclipse.org/mailman/listinfo/egit-dev)                          |
-| Build Notices Mailing List | [JGit build notices mailing list](https://dev.eclipse.org/mailman/listinfo/jgit-build)                    | [EGit build notices mailing list](https://dev.eclipse.org/mailman/listinfo/egit-build)                    |
-| Reporting Bugs             | [File new JGit bug](https://github.com/eclipse-jgit/jgit/issues) | [File new EGit bug](https://github.com/eclipse-egit/egit/issues) |
-| User Forum                 | [EGit User Forum](https://www.eclipse.org/forums/index.php?t=thread&frm_id=48)                            |                                                                                                           |
+| Channel | JGit | EGit |
+|---------|------|------|
+| Developer Mailing List | [JGit developer mailing list](https://dev.eclipse.org/mailman/listinfo/jgit-dev) | [EGit developer mailing list](https://dev.eclipse.org/mailman/listinfo/egit-dev)                          |
+| Build Notices Mailing List | [JGit build notices mailing list](https://dev.eclipse.org/mailman/listinfo/jgit-build) | [EGit build notices mailing list](https://dev.eclipse.org/mailman/listinfo/egit-build) |
+| Reporting Bugs | [File new JGit bug](https://github.com/eclipse-jgit/jgit/issues) | [File new EGit bug](https://github.com/eclipse-egit/egit/issues) |
+| User Forum | [EGit User Forum](https://www.eclipse.org/forums/index.php?t=thread&frm_id=48) | |
 
 # Automated Developer Setup
 
@@ -76,8 +158,9 @@ authentication, browsing, wiki and issue tracking.
 
 You can browse the repositories on their GitHub mirrors:
 [EGit](https://github.com/eclipse-egit/egit),
-[JGit](https://github.com/eclipse-jgit/jgit) or using the Gerrit gitiles
-plugin:
+[JGit](https://github.com/eclipse-jgit/jgit)
+
+or using the Gerrit gitiles plugin:
 [EGit](https://eclipse.gerrithub.io/plugins/gitiles/eclipse-egit/egit/),
 [JGit](https://eclipse.gerrithub.io/plugins/gitiles/eclipse-jgit/jgit/).
 
@@ -125,11 +208,11 @@ file which you can use as follows:
 - File \> Import \> Install \> Install Software Items from File
 - Browse...
   - Go to the location of your egit repository, open the *tools*
-        directory and select *egit-developer-tools.p2f*
+    directory and select *egit-developer-tools.p2f*
   - Alternatively, if you only want to contribute to JGit, download
-        the file from the above link and select it
+    the file from the above link and select it
 - All the items you don't already have should be selected
-    automatically
+  automatically
 - Finish the wizard
 - Restart
 
@@ -1560,9 +1643,9 @@ should be followed:
 - if you want your changeset reviewed by someone, please add them as a
   reviewer
 
-## Tips & Tricks
+# Tips & Tricks
 
-### Class Loading Issues
+## Class Loading Issues
 
 If you encounter strange class loading issues during runtime (e.g. on UI
 test executions) the following might help:
