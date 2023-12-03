@@ -615,7 +615,6 @@ in the files
 Checkout the master branch and update the versions of jgit and egit to
 be contributed and the URL of the new version.
 
-
 **Download Server**
 
 - milestones (version ends with *-m1*, *-m2*, *-m3*) and release candidates
@@ -740,6 +739,7 @@ wiki run
 ```bash
 mvn clean install -Dupdate.egit.doc
 ```
+
 Don't forget to check all the generated help pages and especially all
 hyperlinks and images before pushing the updated help to the code review
 system for inclusion into the continuous build.
@@ -763,7 +763,7 @@ web container.
 
 To run these tests from Eclipse the Jetty feature is needed. Use one of
 the target platforms as described in
-[dependencies](#Dependencies "wikilink").
+[dependencies](#dependencies "wikilink").
 
 ## EGit Core Tests
 
@@ -895,7 +895,7 @@ and JGit also cannot accept Github pull requests.
 
 Since the Eclipse Foundation decided to
 [deprecate their Gerrit server](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/wikis/Gerrit/Gerrit-and-Bugzilla-deprecation-and-migration-plan)
-EGit and JGit 
+EGit and JGit
 [migrated their repositories to GerritHub](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3137)
 at <https://eclipse.gerrithub.io>. The migration to GerritHub was
 completed [on Nov 21, 2023](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3137#note_1391288).
@@ -1112,7 +1112,7 @@ greater than 1000 (yes, this includes comments) then a CQ is required.
 
 - Visit the [GerritHub](https://eclipse.gerrithub.io/) to start reviewing
 
-### Using Gerrit with EGit:
+### Using Gerrit with EGit
 
 Eclipse will look for your private key in the SSH2 Home location
 specified in the General\>Network Connections\>SSH2 Preference Page.
@@ -1527,7 +1527,7 @@ the mailing list.
 ## To add a reviewer
 
 Once you've pushed your commit to Gerrit for review, you can go to the
-web page (https://eclipse.gerrithub.io) and see your changes. By
+web page (<https://eclipse.gerrithub.io>) and see your changes. By
 clicking on the review, there's an option to add a reviewer by e-mail
 address; they'll then be sent a message indicating that they'd like your
 review on the item.
