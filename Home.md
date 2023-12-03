@@ -1,4 +1,4 @@
-![Image:Egit.png](Egit.png "Image:/images/Egit.png")
+![Image:Egit.png](images/Egit.png "Image:Egit.png")
 
 EGit is an Eclipse Team provider for Git. Git is a distributed SCM,
 which means every developer has a full copy of all history of every
