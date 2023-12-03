@@ -203,7 +203,7 @@ wide settings are usually not used on non-Windows platforms.
 
 **Note**: pushing to a GitHub repository via HTTPS or fetching from a
 private GitHub repository via HTTPS may ask you for your log-in
-credentials (username and password). Use a 
+credentials (username and password). Use a
 **[personal access token](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/creating-a-personal-access-token)**
 (PAT) as the password. Do *not* use your normal log-in password for your
 user account at GitHub!
@@ -222,7 +222,7 @@ Some hints:
 
 ### Create Local Repository
 
-- follow [Getting Started](#Getting-Started) to create a new
+- follow [Getting Started](#getting-started) to create a new
   local repository (with your content instead of the demo project).
 
 ### Create Repository at GitHub
@@ -536,7 +536,6 @@ The above has the following implications:
 - It is probably not a good idea to make a project the root folder of
   your Repository.
 
-
 The reason is that you will never be able to add another project to this
 Repository, as the .project file will occupy the root folder; you could
 still add projects as sub-folders, but this kind of project nesting is
@@ -568,11 +567,11 @@ Workspace.
 ### Creating a new empty Git Repository
 
 You can create a project first and share it afterwards. The Share
-Project Wizard supports creation of Git repositories (see 
+Project Wizard supports creation of Git repositories (see
 [Adding a project to version control](Adding-a-project-to-version-control)).
 
 You can also create a new empty Git Repository from the Git Repositories
-View (see [Creating a Repository](#Creating-a-Repository)).
+View (see [Creating a Repository](#creating-a-repository)).
 
 ### Creating a Git Repository for multiple Projects
 
@@ -625,7 +624,7 @@ The first option is used if you start with a remote repository. The
 clone operation will copy that repository to your local file system. To
 start the Clone Wizard click **Clone...**. The Clone Wizard is described
 in more detail in
-[Cloning Remote Repositories](#Cloning-Remote-Repositories).
+[Cloning Remote Repositories](#cloning-remote-repositories).
 Upon successful completion of the clone operation, the newly cloned
 repository appears in the list automatically.
 
@@ -721,7 +720,7 @@ using
 Next**
 
 or from the "Git Repositories View" (described in
-[Managing Repositories](#Managing-Repositories)) using
+[Managing Repositories](#managing-repositories)) using
 the **Clone a Git Repository** toolbar button or view menu.
 
 #### Repository Selection
@@ -766,7 +765,6 @@ The following protocols are supported:
 - **ssh** - Git over [secure shell
   (SSH)](http://tools.ietf.org/html/rfc4251) protocol. Typically used
   for authenticated write access to the repository.
-
 
 **Note:** If you are behind a firewall you may need to configure your
 proxy settings (**Preferences \> General \> Network Connections**). Many
@@ -819,7 +817,7 @@ soon will be available for Gerrit. For both you need to install the
 respective Mylyn connectors. The Gerrit Mylyn connector extension then
 will also configure the remote repository for the work with Gerrit. This
 can also be done or changed later from the Git Repositories View, see
-[Gerrit Configuration](#Gerrit-Configuration).
+[Gerrit Configuration](#gerrit-configuration).
 
 When you have installed such an extension, the Clone wizard opens with a
 selection page where you can choose between different sources of the
@@ -832,14 +830,14 @@ repository to clone:
 #### Pushing to upstream
 
 If you are working with a local branch which has a so-called
-"[Upstream Configuration](#Upstream-Configuration)", the most convenient
+"[Upstream Configuration](#upstream-configuration)", the most convenient
 way for pushing relies on this upstream configuration.
 
 Typically local branches are created based on a remote tracking branch.
 Since the remote tracking branch is associated with a remote and the
 remote contains the information required to access the corresponding
 remote repository, it is possible to automatically create this upstream
-configuration while creating the local branch (see [Branching](#Branching)
+configuration while creating the local branch (see [Branching](#branching)
 for more information).
 
 When pushing upstream from the local branch, push requires no further
@@ -887,14 +885,14 @@ and the URI is changed in this dialog, the new URI will also be used for
 Pull, so care should be taken when doing so.
 
 The RefMapping Group allows specification of one or several RefSpecs
-(see [Refspecs](#Refspecs)) for Push.
+(see [Refspecs](#refspecs)) for Push.
 
 "Add" will open a small wizard that helps in the creation of the
 RefSpecs. You can also paste a RefSpec from the clipboard into the list.
 
 Clicking on the "Advanced" control will show/hide an "Edit
 (Advanced...)" button that allows for more complex RefSpec editing
-similar to the [Push Wizard](#Push-Wizard) below.
+similar to the [Push Wizard](#push-wizard) below.
 
 The buttons in the lower button bar allow you to save your changes and
 do the push immediately, save the changes without fetching, dry-run
@@ -903,7 +901,7 @@ Cancel.
 
 #### Direct Push
 
-Alternatively, you can use [Direct Push Support](#Direct-Fetch-and-Push-Support)
+Alternatively, you can use [Direct Push Support](#direct-fetch-and-push-support)
 on a Push Specification of a Remote.
 
 #### Push Wizard
@@ -925,7 +923,7 @@ The most powerful (but also most complex) way is using the Push Wizard
 
 ##### Push Ref Specifications
 
-See also [Refspecs](#Refspecs) for more explanations.
+See also [Refspecs](#refspecs) for more explanations.
 
 Click **Next**
 If this is the first time you connect to this repository via ssh you
@@ -1038,8 +1036,8 @@ Click **Ok** to close the dialog.
 
 #### Fetching from upstream
 
-If you are working with a local branch which has a so-called 
-"[Upstream Configuration](#Upstream-Configuration)", the most convenient
+If you are working with a local branch which has a so-called
+"[Upstream Configuration](#upstream-configuration)", the most convenient
 way for fetching relies on this upstream configuration.
 
 A local branch is typically created based on a remote tracking branch.
@@ -1047,7 +1045,7 @@ Since the remote tracking branch is associated with a remote and this
 remote contains the information required to access the remote
 repository, it is possible to automatically create this upstream
 configuration while creating the local branch (see
-[Branching](#Branching) for more information).
+[Branching](#branching) for more information).
 
 When fetching from upstream, this persisted configuration can be used to
 fetch automatically without the need to provide further parameters in a
@@ -1056,7 +1054,7 @@ dialog.
 In order to fetch from upstream, click **Team \> Fetch from upstream**
 on a project or click **Fetch from upstream** on a Repository in the
 Repositories View. There is also an action available in the
-[Git Command Group](#Git-Workbench-Toolbar-and-Git-Workbench-Menu).
+[Git Command Group](#git-workbench-toolbar-and-git-workbench-menu).
 
 Fetch will be executed immediately after selecting the action. Once
 finished, a confirmation dialog will be shown displaying information
@@ -1082,7 +1080,7 @@ following is shown.
 The URI field can be used to add/change the fetch URI.
 
 The RefMapping Group allows specification of one or several RefSpecs
-(see [Refspecs](#Refspecs)) for Fetch.
+(see [Refspecs](#refspecs)) for Fetch.
 
 The "Add" button will open a small wizard that helps in the creation of
 the RefSpecs. You can also paste a RefSpec from the clipboard into the
@@ -1090,7 +1088,7 @@ list.
 
 Clicking on the "Advanced" control will show/hide an "Edit
 (Advanced...)" button that allows for more complex RefSpec editing
-similar to the [Fetch Wizard](#Fetch-Wizard).
+similar to the [Fetch Wizard](#fetch-wizard).
 
 The buttons in the lower button bar allow you to save your changes and
 do the fetch immediately, save the changes without fetching, dry-run
@@ -1100,7 +1098,7 @@ Cancel.
 #### Direct Fetch
 
 Another way for fetching is to use
-[Direct Fetch Support](#Direct-Fetch-and-Push-Support) on a Fetch
+[Direct Fetch Support](#direct-fetch-and-push-support) on a Fetch
 Specification of a Remote.
 
 #### Fetch Wizard
@@ -1123,7 +1121,7 @@ Wizard **Team \> Fetch...**
 
 ##### Fetch Ref Specifications
 
-See also [Refspecs](#Refspecs) for more explanations.
+See also [Refspecs](#refspecs) for more explanations.
 
 Click **Next**
 Click **Add all branches spec**
@@ -1192,7 +1190,7 @@ A fetch result dialog is shown.
   EGit can configure a tracking relationship so that subsequent pulls
   will fetch and then merge or rebase (depending on the configuration
   of this tracking relationship) the changes from the tracked upstream
-  branch; see [Branching](#Branching) for details.
+  branch; see [Branching](#branching) for details.
 
 Ad-hoc selection of the upstream branch to pull from is not yet
 supported by EGit.
@@ -1285,7 +1283,7 @@ uploaded. First, edit the commit(s):
   Commits](#Amending-Commits)).
 - In case you have multiple dependent commits and need to edit a
   commit other than the last one, you can do an interactive rebase
-  (see [Interactive Rebase](#Interactive-Rebase)).
+  (see [Interactive Rebase](#interactive-rebase)).
   Alternatively, check out the commit you want to edit, amend it and
   then cherry-pick the later commits on top (this is what interactive
   rebase does for you).
@@ -1322,7 +1320,7 @@ well as some additional options:
   will be able to find the commit pertaining to the change at
   FETCH_HEAD (go to the Repositories View and find FETCH_HEAD under
   the References node of your Repository, see
-  [Inspecting References](#Inspecting-References)).
+  [Inspecting References](#inspecting-references)).
   The name for the branch or tag is suggested by the dialog but can be
   overwritten as needed.
   Since deletion of tags is currently not supported in EGit, we
@@ -1359,7 +1357,7 @@ change, or the change number part of such a URL (numbers separated by
 ## Working with Gitflow
 
 If you are using Gitflow
-(http://nvie.com/posts/a-successful-git-branching-model/), EGit allows
+(<http://nvie.com/posts/a-successful-git-branching-model/>), EGit allows
 you to work with Gitflow operations, managing feature, release and
 hotfix branches. Install the feature "Git integration for Eclipse -
 Gitflow support" in order to install EGit's Gitflow integration.
@@ -1484,7 +1482,7 @@ These are the default decorations:
 - **partially-staged** - The resource has changes which are added to
   the index and additional changes in the working tree that neither
   reached the index nor have been committed to the repository. See
-  [partial staging from the Git Staging view](#Partial-Staging)
+  [partial staging from the Git Staging view](#partial-staging)
   for how to do that.
 - **added** - The resource has not yet reached any commit in the
   repository but has been freshly added to the Git repository in order
@@ -1496,7 +1494,7 @@ These are the default decorations:
   This means that Git stops checking the working tree files for
   possible modifications, so you need to manually unset the bit to
   tell Git when you change the working tree file. Also see
-  [Assume unchanged action](#Menu-Actions).
+  [Assume unchanged action](#menu-actions).
 
 ### Commit Dialog
 
@@ -1507,7 +1505,6 @@ the content of the working tree (corresponding to git commit -a on the
 command line) the compare dialog will compare the working tree with the
 last commit.
 
-
 ### Comparing Content
 
 In daily work you will often want to see the changes between your last
@@ -1516,14 +1513,14 @@ select a Resource (project, folder, or file) in the project explorer or
 navigator and right-click an action under **Compare With**.
 
 To analyze the contents of a specific commit you should use the
-[History View](#History-View) which supports this task much better,
-see task [Inspecting Commits](#Inspecting-Commits).
+[History View](#history-view) which supports this task much better,
+see task [Inspecting Commits](#inspecting-commits).
 
 #### Compare editor and Synchronize View
 
 If you use any of the submenu actions of **Compare With** on a single
 file, a compare editor will be shown, otherwise (since EGit 3.1) the
-[Synchronize View](#Synchronize-View) will be opened that
+[Synchronize View](#synchronize-view) will be opened that
 lets you browse the changes; by double-clicking on a changed file in
 this view, a compare editor will be opened for this file. In the toolbar
 of the Synchronize View you can select the Sychronize Model you want to
@@ -1553,13 +1550,13 @@ the currently selected resource) can be viewed from the context menu
 
 #### Comparing Working Tree with Any Commit
 
-##### From the project explorer:
+##### From the project explorer
 
 - Select a resource
 - right-click **Compare With \> Commit...**
 - select a commit from the commit graph
 
-##### From the history view (files only):
+##### From the history view (files only)
 
 - Select a file in the package explorer
 - right-click **Team \> Show in History** or **Compare With \>
@@ -1596,7 +1593,7 @@ the project(s) you want to compare and clicking **Compare With \>
 Branch, Tag or Reference**. The result is filtered for the resources you
 selected before starting the comparison.
 
-You can also compare with a branch by clicking the dynamic menu 
+You can also compare with a branch by clicking the dynamic menu
 **Team \> Synchronize** on a project and selecting the *Ref* you want to
 synchronize your working tree against. If the Git repository contains
 multiple Eclipse projects it is sufficient to select one project, the
@@ -1701,7 +1698,7 @@ Label decorators, e.g. in the Package Explorer View, show :
 - files which have been added (marked with "+")
 - modified files (marked with "\>" in front of the filename)
 
-For details see [Label Decorations](#Label-Decorations).
+For details see [Label Decorations](#label-decorations).
 
 Here is an example in the Package Explorer for :
 
@@ -1756,7 +1753,7 @@ the staging view if auto-staging is on).
 #### Committing with the Staging View
 
 The preferred way to create commits with EGit is the
-[Staging View](#Git-Staging-View) since it always shows the current
+[Staging View](#git-staging-view) since it always shows the current
 git status for the selected repository and allows to stage (add to git
 index) and unstage (remove from git index) modified files. Double click
 a file in the **Unstaged Changes** pane to compare it against the git
@@ -1831,7 +1828,7 @@ The semantics of these tags are project or tool specific
   corresponding checkbox in the Commit Dialog is always preselected.
   This parameter can be set on repository level, on system level or on
   user level. See
-  [Repository Configuration](#Repository-Configuration)
+  [Repository Configuration](#repository-configuration)
   for more information.
 - The *Signed-off-by:* footer is used by many projects to create a
   formal track record of declarations that the signing author
@@ -2032,8 +2029,6 @@ three ways:
 - Open the context menu on the HEAD commit in the history view and
   select **Hard Reset**.
 
-
-
 ## Branching
 
 ### General remarks about branches
@@ -2052,7 +2047,7 @@ as it simplifies the task of synchronizing the local changes with the
 remote ones by adding so-called "upstream configuration" to the new
 local branch.
 
-See [Branch Creation dialog](#Branch-Creation-Dialog) for
+See [Branch Creation dialog](#branch-creation-dialog) for
 more details.
 
 #### Upstream configuration
@@ -2060,17 +2055,17 @@ more details.
 Each local branch which is based on a local tracking branch can have
 some additional configuration indicating the remote repository, the
 remote branch, and the so-called pull strategy. See
-[Branch Creation dialog](#Branch-Creation-Dialog) for more details.
+[Branch Creation dialog](#branch-creation-dialog) for more details.
 
 Typically, this configuration is created automatically when creating the
 local branch based on a remote tracking branch. However, it can be
 displayed and edited in the
-[repository configuration](#Repository-Configuration) or by clicking
+[repository configuration](#repository-configuration) or by clicking
 **Show In \> Properties** on a branch in the Repositories View.
 
 ### Checking out an existing Branch
 
-#### From the team menu on a project node:
+#### From the team menu on a project node
 
 - Select **Team \> Switch To...** and select a branch name from the list
 
@@ -2095,7 +2090,7 @@ this case
 ### Creating a New Local Branch
 
 This is always done with the
-[Branch Creation dialog](#Branch-Creation-Dialog). The newly created branch
+[Branch Creation dialog](#branch-creation-dialog). The newly created branch
 can optionally be checked out by selecting a check box on the dialog.
 
 #### From the team menu
@@ -2103,20 +2098,20 @@ can optionally be checked out by selecting a check box on the dialog.
 - Select **Team \> Switch To... \> New Branch...**.
 - On the dialog, select a branch, a tag or a Reference.
 - Click **Create Branch...**.
-- The [Branch Creation dialog](#Branch-Creation-Dialog)
+- The [Branch Creation dialog](#branch-creation-dialog)
   will be opened.
 
 #### From the Repositories View
 
 - Select **Create Branch...** on the "Branches" node or on any
   "Branch", "Tag" or "References" node.
-- The [Branch Creation dialog](#Branch-Creation-Dialog)
+- The [Branch Creation dialog](#branch-creation-dialog)
   will be opened.
 
 #### From the History View
 
 - Select **Create Branch...**
-- The [Branch Creation dialog](#Branch-Creation-Dialog)
+- The [Branch Creation dialog](#branch-creation-dialog)
   will be opened
 
 ### Renaming an Existing Branch
@@ -2209,7 +2204,7 @@ the following configuration can be chosen:
   remote tracking branch
 
 You may view and edit the upstream configuration in the
-[repository configuration](#Repository-Configuration) or by selecting
+[repository configuration](#repository-configuration) or by selecting
 **Show In \> Properties** on a branch in the Repositories View.
 
 EGit also supports the git configuration parameter
@@ -2274,7 +2269,7 @@ fast-forward options.
 
 You can trigger a merge from any branch and tag node and from the
 repository node if you have checked out a local branch. See
-[Merging a Branch or a Tag](#Merging-a-Branch-or-a-Tag) for further
+[Merging a Branch or a Tag](#merging-a-branch-or-a-tag) for further
 details.
 
 #### Merge options
@@ -2328,7 +2323,7 @@ After pressing the Merge button, the following scenarios can occur:
     no conflicts occur the current branch will point to a newly created
     merge commit; if conflicts occur the conflicting files will be
     marked with label decorators (see
-    [Resolving a merge conflict](#Resolving-a-merge-conflict)
+    [Resolving a merge conflict](#resolving-a-merge-conflict)
     for further actions in case of merge conflicts).
 
 ##### Merge Result dialog
@@ -2472,7 +2467,7 @@ conflicts.
 
 The hard reset can be done from the team menu, the Git Repositories View
 or the History View. See
-[Revert all local and staged changes](#Revert-all-local-and-staged-changes)
+[Revert all local and staged changes](#revert-all-local-and-staged-changes)
 for more details.
 
 ## Rebasing
@@ -2509,7 +2504,6 @@ Rebase of "topic" onto "master" would produce
                       A'--B'--C' topic
                      /
         D---E---F---G master
-
 
 Technically, the sequence of commits that are contained in "topic" but
 not in "master" are applied (that is, cherry-picked) on top of "master"
@@ -2917,11 +2911,9 @@ your current development on branch "feature 2".
   for this file
 - Resolve the conflicts by editing the corresponding sources in the
   same way as described in
-  [Resolving a merge conflict](#Resolving-a-merge-conflict)
+  [Resolving a merge conflict](#resolving-a-merge-conflict)
 - **Add** the files you edited to mark the conflicts resolved
 - **Commit** the conflict resolution
-
-
 
 ## Tagging
 
@@ -3002,8 +2994,6 @@ In the History View, tags are shown as yellow labels.
 
 Signed tags are not yet supported by EGit, use command line
 **`git`` ``tag`` ``-s`** instead.
-
-
 
 ## Patches
 
@@ -3115,7 +3105,7 @@ view using **OK**:
 #### Cloning a Repository
 
 In order to clone a Repository, refer to
-[Cloning remote Repositories](#Cloning-a-Repository). After a successful
+[Cloning remote Repositories](#cloning-a-repository). After a successful
 clone operation, the newly cloned Repository should appear in the Git
 Repositories View automatically.
 
@@ -3124,7 +3114,7 @@ toolbar to start the Clone wizard:
 
 ![Image:RepoMgrCloneRepositoryIcon.png](images/RepoMgrCloneRepositoryIcon.png "Image:RepoMgrCloneRepositoryIcon.png")
 
-Please refer to [Cloning remote Repositories](#Cloning-a-Repository)
+Please refer to [Cloning remote Repositories](#cloning-a-repository)
 about how to use the wizard.
 
 #### Creating a Repository
@@ -3207,7 +3197,7 @@ the name of the Repository and its location in the local file system.
 The "Branches" and "Tags" nodes allow browsing and manipulation of tags
 and branches. The "References" node lists other references which are not
 branches or tags, most notably the "HEAD" and "FETCH_HEAD" symbolic
-references (see [Git References](#Git-References)).
+references (see [Git References](#git-references)).
 
 The "Working Directory" node displays the location and structure of the
 working directory on the local file system (only in case of a
@@ -3261,7 +3251,7 @@ the repository is set as context, otherwise the directory corresponding
 to the currently selected "Folder" node.
 
 The details of project import are discussed in
-[Use the New Projects Wizard](#Use-the-New-Projects-Wizard).
+[Use the New Projects Wizard](#use-the-new-projects-wizard).
 
 #### Branch and Tag Support
 
@@ -3289,7 +3279,7 @@ respective node or by selecting the corresponding context menu entry.
 ##### Creation and Deletion of Branches
 
 Local branches can be created using the
-[Branch Creation Dialog](#Branch-Creation-Dialog). The wizard is opened by
+[Branch Creation Dialog](#branch-creation-dialog). The wizard is opened by
 right-clicking on the "Branches", the "Local Branches" on any "Branch"
 and "Tag" node).
 
@@ -3305,7 +3295,7 @@ tracking) branch node.
 
 You can trigger a merge from any branch and tag node and from the
 repository node if you have checked out a local branch. See
-[Merging](#Merging) for further details of the merging
+[Merging](#merging) for further details of the merging
 features.
 
 - When you select any branch node other than the currently checked out
@@ -3315,7 +3305,7 @@ features.
 - When you select the repository node or the currently checked out
   branch, use **Merge...** to open the merge dialog. The merge dialog
   is described at
-  [Merging a branch or a tag into the current branch](#Merging-a-branch-or-a-tag-into-the-current-branch).
+  [Merging a branch or a tag into the current branch](#merging-a-branch-or-a-tag-into-the-current-branch).
 
 ##### Synchronizing with a Branch or a Tag
 
@@ -3340,7 +3330,7 @@ mark and the "HEAD" entry under the "Symbolic References" node shows the
 
 Right click and select **Reset...** on any branch or tag. This opens a
 dialog which lets you decide on the reset type. See
-[Resetting you current HEAD](#Resetting-your-current-HEAD) for further
+[Resetting you current HEAD](#resetting-your-current-head) for further
 details.
 
 ##### "Detached" HEAD
@@ -3447,14 +3437,14 @@ A default fetch specification is created when the repository is cloned.
 You can edit the fetch specification with the menu entry **Configure
 Fetch...**. This opens a wizard. On the first page you can edit the
 Fetch URI. Ob the second page you can determine the fetch ref
-specifications, see [Fetch Ref Specifications](#Fetch-Ref-Specifications).
+specifications, see [Fetch Ref Specifications](#fetch-ref-specifications).
 
 You can create or edit a push specification with the menu entry
 **Configure Push...**. This opens a wizard. On the first page you can
 edit the Push URIs. If a fetch is specified the fetch URI is
 automatically included into the push specification and no additional
 Push URI is needed. On the second page you can determine the push ref
-specifications, see [Push Ref Specifications](#Push-Ref-Specifications).
+specifications, see [Push Ref Specifications](#push-ref-specifications).
 
 ##### Adding a Remote Configuration
 
@@ -3471,7 +3461,7 @@ will ask for the URI of the Repository to fetch from:
 
 Click **Change...** to open a dialog that allows you to select a URI.
 The next step is to define the Remote Specification for the fetch URI.
-See [Fetch Ref Specifications](#Fetch-Ref-Specifications)
+See [Fetch Ref Specifications](#fetch-ref-specifications)
 about the details.
 
 If the **Configure Push** checkbox was selected, the next wizard page
@@ -3488,7 +3478,7 @@ enabled, even though there is no Push URI in the list:
 ![Image:Egit-0.9-repo-view-createRemoteWizardPush.png](images/Egit-0.9-repo-view-createRemoteWizardPush.png "Image:Egit-0.9-repo-view-createRemoteWizardPush.png")
 
 The next step is to define the Remote Specification for the push URIs.
-See [Push Ref Specifications](#Push-Ref-Specifications) about
+See [Push Ref Specifications](#push-ref-specifications) about
 the details.
 
 Upon completion, the new Remote configuration will be visible:
@@ -3520,7 +3510,7 @@ This opens a wizard with one page:
   configuration parameter **gerrit.createchangeid** to *true*. This
   ensures that the checkbox **Compute Change-Id for Gerrit Code
   Review** in the Commit dialog is selected by default. See
-  [Commit Message](#Commit-Message) for details.
+  [Commit Message](#commit-message) for details.
 
 - If you want to configure automatic Change-Id insertion at a later
   point in time you may use the repository configuration editor
@@ -3616,19 +3606,19 @@ confirm deletion of these projects from the Eclipse workspace.
 #### Show in History
 
 The command **Show in \> History** will open the
-[History View](#History-View) showing all changes in the selected
+[History View](#history-view) showing all changes in the selected
 repository.
 
 #### Show in Reflog
 
 The command **Show in \> Reflog** will open the
-[Git Reflog view](#Git-Reflog-View) showing the Git reflog of the
+[Git Reflog view](#git-reflog-view) showing the Git reflog of the
 selected repository.
 
 #### Show in Properties
 
 The command **Show in \> Properties** will open the
-[Properties view](#Repository-Configuration) showing the properties of
+[Properties view](#repository-configuration) showing the properties of
 the selected repository.
 
 ## Working with Tasks
@@ -3700,7 +3690,7 @@ The EGit commit viewer displays the following commit information:
 ### Checking out a commit
 
 This checks out the commit displayed in the commit viewer. The commit
-will be checked out and [HEAD will become detached](#Detached-HEAD).
+will be checked out and [HEAD will become detached](#detached-head).
 
 ### Cherry picking a commit
 
@@ -3713,8 +3703,8 @@ The commit viewer can be opened from the following places:
 
 - History view table context menu
 - Double-clicking commits in the Pull/Fetch dialog results table
-- [Open commit dialog](#Open-commit-dialog)
-- [Blame annotation popup](#Finding-the-author-of-each-line-in-a-file)
+- [Open commit dialog](#open-commit-dialog)
+- [Blame annotation popup](#finding-the-author-of-each-line-in-a-file)
 - [Reflog View](#Reflog-View)
 
 ## Searching for commits
@@ -3737,7 +3727,7 @@ tree associated with it.
 
 Commit search results are displayed in the standard Eclipse Search view.
 Results are grouped by repository when in Tree mode. Double-clicking a
-commit from the Search view will open it in the [commit viewer](#Viewing-Commits).
+commit from the Search view will open it in the [commit viewer](#viewing-commits).
 
 ![Image:Git-search-results.png](images/Git-search-results.png "Image:Git-search-results.png")
 
@@ -3778,7 +3768,7 @@ from the **Revisions** sub-menu available from the ruler context-menu.
 ![Image:Egit-3.2-BlameImprovements.png](images/Egit-3.2-BlameImprovements.png "Image:Egit-3.2-BlameImprovements.png")
 
 Click **open commit** to open the commit in the
-[commit viewer](#Viewing-Commits), click **show in history** to show
+[commit viewer](#viewing-commits), click **show in history** to show
 the commit in the History View. Click **show annotations** to show
 annotations of the parent commit of the commit shown in the hover.
 
@@ -4034,91 +4024,88 @@ Menu
 
 ![Image:Egit-3.1-GitMenu.png](images/Egit-3.1-GitMenu.png "Image:Egit-3.1-GitMenu.png")
 
-
 ### Menu Actions
 
-- [Add](#Track-Changes)
+- [Add](#track-changes)
   - Add changes present in the working tree to the git index, also
     known as staging changes.
   - Put newly created resources under git version control (Git does
     not automatically start tracking resources).
-  - [Resolve conflicts](#Adding-conflict-resolution-to-the-git-index).
-- [Apply Patch](#Applying-Patches) - Apply a patch.
+  - [Resolve conflicts](#adding-conflict-resolution-to-the-git-index).
+- [Apply Patch](#applying-patches) - Apply a patch.
 - **Assume unchanged** - Resources can be flagged "assume unchanged".
   This means that Git stops checking the working tree files for
   possible modifications, so you need to manually unset the bit to
   tell Git when you change the working tree file. This setting can be
   switched on with the menu action **Team \> Assume unchanged** and
   switched back with the menu action **Team \> No Assume unchanged**.
-- [Branch](#Branching), [Create Branch](#Create-Branch...) - Checkout a branch or create
+- [Branch](#branching), [Create Branch](#Create-Branch...) - Checkout a branch or create
   a branch.
 - **Change Credentials** - Change logon credentials of a Fetch or Push
   Specification, credentials are stored per URL in the Eclipse Secure
   Store.
-- **Checkout** - Checkout a [Branch, Tag](#Check-out-of-Branches-and-Tags),
-    [Commit](#Checkout) or Reference.
-- [Cherry-pick](#Cherry-Picking) - Cherry-pick a single
+- **Checkout** - Checkout a [Branch, Tag](#check-out-of-branches-and-tags),
+    [Commit](#checkout) or Reference.
+- [Cherry-pick](#cherry-picking) - Cherry-pick a single
     commit onto the tip of the currently checked out branch.
 - **Clear Credentials** - Clear logon credentials of a Fetch or Push
     Specification, credentials are stored per URL in the Eclipse Secure
     Store.
-- [Commit](#Committing-Changes) - Commit changes.
+- [Commit](#committing-changes) - Commit changes.
 - **Delete Fetch** - Delete a Fetch Specification.
 - **Delete Push** - Delete a Push Specification.
-- [Configure Fetch](#Direct-Fetch-and-Push-Support) -
+- [Configure Fetch](#direct-fetch-and-push-support) -
     Configure a Fetch Specification.
-- [Configure Push](#Direct-Fetch-and-Push-Support) -
+- [Configure Push](#direct-fetch-and-push-support) -
     Configure a Push Specification.
-- [Delete Branch](#Creation-and-Deletion-of-Branches) -
+- [Delete Branch](#creation-and-deletion-of-branches) -
     Delete a branch.
-- [Delete Repository](#Deleting-a-Repository) - Delete a
+- [Delete Repository](#deleting-a-repository) - Delete a
     repository.
 - **Disconnect** - Disconnect the attached Git Team Provider from this
     project. The git repository still exists but is no longer integrated
     with Eclipse.
-- [Ignore](#Git-Ignore) - Add files to .gitignore so that
+- [Ignore](#git-ignore) - Add files to .gitignore so that
     git ignores them.
 - [Import Projects](#Method-for-importing-Projects) -
     Import projects into the Eclipse workbench.
-- [Merge](#Merging) - Merge branches.
-- [Merge Tool](#Using-Merge-Tool) - Resolve conflicts using
+- [Merge](#merging) - Merge branches.
+- [Merge Tool](#using-merge-tool) - Resolve conflicts using
     the Merge Tool.
-- [Open Properties View](#Repository-Configuration) - View
+- [Open Properties View](#repository-configuration) - View
     and edit the repository configuration.
 - [Pull](#Pulling-New-Changes-from-Upstream-Repositories) -
     Pull changes from remote branch tracked by currently checked out
     local branch.
-- **Remote \>**[Fetch From](#Fetching-from-other-Repositories) - Fetch changes
+- **Remote \>**[Fetch From](#fetching-from-other-repositories) - Fetch changes
     from a remote repository
 - **Remote \>** [Fetch from Gerrit](#Fetching-a-change-from-a_Gerrit-Code-Review-Server) -
     Fetch change from a Gerrit Code Review Server
-- **Remote \>** [Push](#Pushing-to-other-Repositories) -
+- **Remote \>** [Push](#pushing-to-other-repositories) -
     Push changes to other repositories
 - **Remote \>** [Configure Fetch from Upstream](#Configuring-upstream-fetch) - Configure
     Upstream for automated fetch
-- **Remote \>** [Configure Push to Upstream](#Configuring-upstream-push) - Configure
+- **Remote \>** [Configure Push to Upstream](#configuring-upstream-push) - Configure
     upstream for automated push
-- [Rebase](#Rebasing) - Rebase a branch onto another one.
-- [Remove Repository](#Removing-a-Repository-from-the-Repositories-View) -
+- [Rebase](#rebasing) - Rebase a branch onto another one.
+- [Remove Repository](#removing-a-repository-from-the-repositories-view) -
     Remove a repository from the Repositories View.
-- [Rename Branch](#Renaming-an-Existing-Branch) - Rename a
+- [Rename Branch](#renaming-an-existing-branch) - Rename a
     branch.
-- [Reset](#Resetting-your-current-HEAD) - Reset the current
+- [Reset](#resetting-your-current-head) - Reset the current
     HEAD, Index or Working Tree.
-- [Show in History](#History-View) - Show the selected
+- [Show in History](#history-view) - Show the selected
     resource in the History View.
-- [Show in Repositories View](#Managing-Repositories) -
+- [Show in Repositories View](#managing-repositories) -
     Show the selected resource in the Repositories View.
-- [Switch to...](#Checking-out-an-existing-Branch) - Switch
+- [Switch to...](#checking-out-an-existing-branch) - Switch
     to (also known as checkout) another branch or tag.
-- [Synchronize](#Comparing-with-Branches-Synchronize) -
+- [Synchronize](#comparing-with-branches-synchronize) -
     Synchronize local and remote branches with each other.
-- [Tag](#Tagging) - Create, delete tags.
+- [Tag](#tagging) - Create, delete tags.
 - **Untrack** - Remove resources from git version control. If you want
   to delete the resource from the working tree click also **Delete**
   in the resource's context menu.
-
-
 
 ## Git Perspective and Views
 
@@ -4130,7 +4117,7 @@ Repository Exploring perspective
 ### Git Repositories View
 
 **Window \> Open View \> Git \> Git Repositories** opens the Git
-Repositories view which is explained in detail [here](#Managing-Repositories).
+Repositories view which is explained in detail [here](#managing-repositories).
 
 ### History View
 
@@ -4181,7 +4168,6 @@ commit.
 
 The first column of this table describes the nature of the change for
 each file:
-
 
 **ADD**  the file was added by the commit
 
@@ -4265,7 +4251,7 @@ current input by selecting the two commits and right-clicking on
 **Compare with each other**. If the current input is not a file, there
 is an additional menu action **Compare with each other in Tree**. The
 first action opens an Eclipse compare editor, the second opens the
-[Git Tree Compare View](#Git-Tree-Compare-View).
+[Git Tree Compare View](#git-tree-compare-view).
 
 Furthermore, it is possible to select any number of commits and
 right-click **Open** to see all versions of the file corresponding to
@@ -4483,9 +4469,9 @@ This checks out the currently selected commit. If a branch exists for
 this commit, the branch is checked out, if more than one branch exists
 for this commit, a dialog will be shown asking which branch should be
 checked out. If no branches exist for the commit, the commit will be
-checked out and [HEAD will become detached](#Detached-HEAD).
+checked out and [HEAD will become detached](#detached-head).
 
-##### Create Branch...
+##### Create Branch
 
 Creates a branch on the currently selected commit. A dialog will be
 shown asking for a branch name and whether the newly created branch
@@ -4501,12 +4487,12 @@ shown asking which branches should be deleted. If commits become
 unreachable on "Delete Branch" a confirmation dialog will be shown to
 prevent accidental unreachability of commits.
 
-##### Create Tag...
+##### Create Tag
 
 Creates a tag on the currently selected commit. A dialog will be shown
 asking for a tag name and a tag message.
 
-##### Create Patch...
+##### Create Patch
 
 This action is not available on the very first commit of a Repository.
 It will create a patch containing the changes of the currently selected
@@ -4590,7 +4576,7 @@ by the selected commit. Selecting the context menu action **Show
 Annotations** on selected files will open the file in a (read-only)
 editor and display an annotation ruler with commit and author
 information for each line in a file. See
-[this section](#Finding-the-author-of-each-line-in-a-file).
+[this section](#finding-the-author-of-each-line-in-a-file).
 
 ### Synchronize View
 
@@ -4662,7 +4648,7 @@ Java package).
 in the Package Explorer). Git Commits: displays a Git Commit based model.
 This model shows incoming changes grouped by commit which is handy
 for seeing who released what and why. For outgoing changes,
-you can create commits by [creating commits](#Committing-Changes).
+you can create commits by [creating commits](#committing-changes).
 The display format of the Git commit description can be configured
 in the preferences under **Team \> Git \> Label Decorations**
 in the tab **Other**.
@@ -4683,12 +4669,10 @@ from the tool bar.
 
 ![Image:Egit-0.9-synchronize-expand-collapse.png](images/Egit-0.9-synchronize-expand-collapse.png "Image:Egit-0.9-synchronize-expand-collapse.png")
 
-
-
 ### Git Tree Compare View
 
 This view will be opened by some of the **Compare With** actions (see
-[Comparing Content](#Comparing-Content)). When started from a
+[Comparing Content](#comparing-content)). When started from a
 resource (e.g. a project or folder), it will look similar to the
 resources in the workspace. However, the usual icons on the files will
 be replaced with icons showing the change state (added, deleted,
@@ -4801,7 +4785,7 @@ hyperlink ref name in the top right of the view. Double-clicking or
 selecting the context menu action **Open in Commit Viewer** on a reflog
 entry opens the corresponding commit in the commit viewer. The context
 menu action **Checkout** will checkout the selected commit and the
-[HEAD will become detached](#Detached-HEAD).
+[HEAD will become detached](#detached-head).
 
 ## Git URLs
 
@@ -4831,10 +4815,10 @@ EGit supports the following protocols
 
 Git URLs are used when
 
-- [cloning repositories](#Cloning-Remote-Repositories)
-- [fetching](#Fetching-from-other-Repositories) changes
+- [cloning repositories](#cloning-remote-repositories)
+- [fetching](#fetching-from-other-repositories) changes
   from another repository
-- [pushing](#Pushing-to-other-Repositories) changes to
+- [pushing](#pushing-to-other-repositories) changes to
   another repository
 
 ### HTTP(S) connections
@@ -4930,14 +4914,14 @@ rev-parse](http://www.kernel.org/pub/software/scm/git/docs/git-rev-parse.html).
 ## Refspecs
 
 A "refspec" is used by fetch and push operations to describe the mapping
-between remote [Ref](#Git-References) and local
-[Ref](#Git-References). Semantically they define how local
+between remote [Ref](#git-references) and local
+[Ref](#git-references). Semantically they define how local
 branches or tags are mapped to branches or tags in a remote repository.
 In native git they are combined with a colon in the format <src>:<dst>,
 preceded by an optional plus sign, + to denote forced update. In EGit
 they can be displayed and also edited in tabular form in the
-[Push Ref Specification](#Push-Ref-Specifications) and the
-[Fetch Ref Specification](#Fetch-Ref-Specifications) and other dialogs.
+[Push Ref Specification](#push-ref-specifications) and the
+[Fetch Ref Specification](#fetch-ref-specifications) and other dialogs.
 
 The "left-hand" side of a RefSpec is called source and the "right-hand"
 side is called destination. Depending on whether the RefSpec is used for
@@ -4952,7 +4936,7 @@ A typical example for a Push RefSpec could be
     HEAD:refs/heads/master
 
 This means that the currently checked out branch (as signified by the
-HEAD Reference, see [Git References](#Git-References)) will
+HEAD Reference, see [Git References](#git-references)) will
 be pushed into the master branch of the remote repository.
 
 ### Fetch Refspecs
@@ -4971,21 +4955,21 @@ you track from your repository.
 
 In EGit Remotes are defined when
 
-- [Cloning a repository](#Cloning-Remote-Repositories) from
+- [Cloning a repository](#cloning-remote-repositories) from
     another repository, by convention this repository the newly cloned
     one has been created from is named "origin". If you prefer a
     different name the clone wizard allows to specify that.
-- [Defining Remotes in the Repositories View](#Remote-Repositories)
+- [Defining Remotes in the Repositories View](#remote-repositories)
 
 A Remote first of all defines a **name** for the repository whose
 branches you track, this is important since you may want to track
 branches from different repositories so the name helps to understand
 what repository a certain operation is dealing with. In addition
-[Refspecs](#Refspecs) specified for a given Remote define a
+[Refspecs](#refspecs) specified for a given Remote define a
 **mapping of branches and tags** in your local repository to branches
 and tags in the remote repository. You may want to use different
 mappings for inbound or outbound transport operations hence there are
-[editors](#Cloning-Remote-Repositories) to define Fetch and
+[editors](#cloning-remote-repositories) to define Fetch and
 Push Configurations available in EGit.
 
 ## Git Ignore
@@ -4993,7 +4977,7 @@ Push Configurations available in EGit.
 `.gitignore` files located in the working tree specify files that
 intentionally should not be tracked by git. They only concern files that
 are not yet tracked by git. In order to ignore uncommitted changes in
-already tracked files refer to the [assume unchanged action](#Menu-Actions).
+already tracked files refer to the [assume unchanged action](#menu-actions).
 
 Each line in `.gitignore` files defines a pattern. Git checks ignore
 patterns following the hierarchy of the working tree from highest to
@@ -5018,6 +5002,6 @@ definition:
 - wildcards in patterns do not match **/** in path names
 - a leading slash matches the beginning of a pathname
 
-The EGit **Ignore** [menu action](#Menu-Actions) adds the
+The EGit **Ignore** [menu action](#menu-actions) adds the
 selected resource to the `.gitignore` file in the resource's parent
 directory. To enter other ignore patterns use a text editor.
