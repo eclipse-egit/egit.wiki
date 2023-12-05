@@ -33,23 +33,19 @@ repository, and they will be in effect for any *Commit & Push* operation
 on a particular repository until changed again via this "Push Settings"
 button.
 
-*Commit & Push* performs the equivalent of
-
-` git push `<remote>` HEAD:`<upstream branch>
+*Commit & Push* performs the equivalent of `git push <remote> HEAD:<upstream branch>`
 
 The remote is determined via git configs
-[`branch.`<name>`.pushRemote`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-branchltnamegtpushRemote),
+[`branch.<name>.pushRemote`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-branchltnamegtpushRemote),
 [`remote.pushDefault`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-remotepushDefault),
-[`branch.`<name>`.remote`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-branchltnamegtremote),
+[`branch.<name>.remote`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-branchltnamegtremote),
 "`origin`". The upstream branch is determined from the
-[`branch.`<name>`.merge`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-branchltnamegtmerge)
+[`branch.<name>.merge`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-branchltnamegtmerge)
 git configuration of the currently checked out branch; if none is set,
 the upstream branch is assumed to have the same name as the current
 local branch.
 
-Activating the "Force Push" option changes this to
-
-` git push `<remote>` +HEAD:`<upstream branch>
+Activating the "Force Push" option changes this to `git push <remote> +HEAD:<upstream branch>`
 
 **Note:** if the repository is configured for Gerrit and the *Commit &
 Push* operation will attempt pushing to Gerrit, then the "Push Settings"
@@ -76,47 +72,56 @@ To configure an external diff or merge tool via the preference page:
 Alternatively, you can select using the available git configuration and
 configure a tool via `git config`:
 
-`[merge]`
-`       tool = customMergeTool`
-`[mergetool "customMergeTool"]`
-`       cmd = kdiff3 "$LOCAL" "$REMOTE" "$MERGED" "$BASE"`
-`       path = /usr/bin/kdiff3`
-`       prompt = false`
-`       trustExitCode = false`
+```
+[merge]
+       tool = customMergeTool
+[mergetool "customMergeTool"]
+       cmd = kdiff3 "$LOCAL" "$REMOTE" "$MERGED" "$BASE"
+       path = /usr/bin/kdiff3
+       prompt = false
+       trustExitCode = false
 
-`[diff]`
-`     tool = customDiffTool`
-`[difftool "customDiffTool"]`
-`       cmd = kdiff3 "$LOCAL" "$REMOTE"`
+[diff]
+       tool = customDiffTool
+[difftool "customDiffTool"]
+       cmd = kdiff3 "$LOCAL" "$REMOTE"
+```
 
 To use a tool available on your system as default, specify e.g. the
 following via git config:
 
-`[merge]`
-`       tool = kdiff3`
+```
+[merge]
+       tool = kdiff3
+```
 
 You can override the default tool per folder and per file type, using
 the `.gitattributes` file in a folder. The override will apply for
 subfolders, as long as a subfolder does not override the tool via
 `.gitattributes`:
 
-`attributes:`
-`*  mergetool=kdiff3`
-`*.txt  difftool=kompare`
+```
+*  mergetool=kdiff3
+*.txt  difftool=kompare
+```
 
 To configure an external diff or merge tool via product customization,
 specify the following in your customization file (passed to Eclipse via
 the command line argument, e.g.
 `-pluginCustomization /some/path/my_customization.ini`):
 
-`org.eclipse.egit.ui/diff_tool_custom=kdiff3`
-`org.eclipse.egit.ui/diff_tool_mode=3`
+```
+org.eclipse.egit.ui/diff_tool_custom=kdiff3
+org.eclipse.egit.ui/diff_tool_mode=3
+```
 
 You can also configure a external tools per-extension. The value of the
 preference is comma separated pairs of extension and invocation command:
 
-`org.eclipse.egit.ui/external_diff_tool_per_extension=txt,/usr/bin/kdiff3 "$LOCAL" "$REMOTE"`
-`org.eclipse.egit.ui/diff_tool_mode=1`
+```
+org.eclipse.egit.ui/external_diff_tool_per_extension=txt,/usr/bin/kdiff3 "$LOCAL" "$REMOTE"
+org.eclipse.egit.ui/diff_tool_mode=1
+```
 
 ## Other Changes
 
