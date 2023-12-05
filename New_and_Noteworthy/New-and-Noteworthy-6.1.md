@@ -177,7 +177,7 @@ normally provided via environment variable `SSH_AUTH_SOCK`). Using this
 environment variable is the single default.
 
 See also the [JGit description of SSH agent
-support](JGit/New_and_Noteworthy/6.1#SSH "wikilink") for additional
+support](https://github.com/eclipse-jgit/jgit/wiki/New-and-Noteworthy-6.1#ssh) for additional
 details.
 
 ## Other Changes
@@ -199,5 +199,5 @@ You can see the UI changes in action in the
 # See Also
 
 See also the
-[new features in JGit](JGit/New_and_Noteworthy/6.1 "wikilink") for additional
+[new features in JGit](https://github.com/eclipse-jgit/jgit/wiki/New-and-Noteworthy-6.1) for additional
 information.
