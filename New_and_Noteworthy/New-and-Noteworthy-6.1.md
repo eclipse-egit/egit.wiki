@@ -66,7 +66,7 @@ and tags shown in the Git Repositories view.
 
 The *Commit & Push* button in the Git Staging view newly also takes into
 account the
-[`branch.`<name>`.merge`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-branchltnamegtmerge)
+[`branch.<name>.merge`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-branchltnamegtmerge)
 git configuration. This configuration defines an upstream branch to push
 to; if not set, EGit will push to an upstream branch with the same name
 as the currently checked-out local branch. *Commit & Push* also ensures
@@ -78,11 +78,11 @@ several branches.
 The push is done as if the *Push Branch...* dialog were run with its
 default settings: the remote to push to is determined normally via git
 configs
-[`branch.`<name>`.pushRemote`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-branchltnamegtpushRemote),
+[`branch.<name>.pushRemote`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-branchltnamegtpushRemote),
 [`remote.pushDefault`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-remotepushDefault),
-[`branch.`<name>`.remote`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-branchltnamegtremote),
+[`branch.<name>.remote`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-branchltnamegtremote),
 "`origin`"; the upstream branch to push to is determined by
-`branch.`<name>`.merge` or, if that is not set, by the name of the local
+`branch.<name>.merge` or, if that is not set, by the name of the local
 branch.
 
 ### Hiding Untracked Files
@@ -117,7 +117,7 @@ the
 it'll use for pushing.
 
 Previously, it would push either whatever was defined in git config
-[`remote.`<name>`.push`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-remoteltnamegtpush),
+[`remote.<name>.push`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-remoteltnamegtpush),
 or if nothing was configured there, it would push the current branch to
 an upstream branch of the same name.
 
@@ -126,19 +126,19 @@ push [Refspec](https://git-scm.com/book/en/v2/Git-Internals-The-Refspec)
 with wildcards (or several push refspecs), the command would push
 several branches, not just the currently checked out branch. Second, if
 the currently checked out branch did have an upstream branch configured
-vis git config
-[`branch.`<name>`.merge`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-branchltnamegtmerge),
+via git config
+[`branch.<name>.merge`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-branchltnamegtmerge),
 this was not honored.
 
 In EGit 6.1, the *Push to Upstream* command now considers also git
 configs
-[`branch.`<name>`.pushRemote`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-branchltnamegtpushRemote)
+[`branch.<name>.pushRemote`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-branchltnamegtpushRemote)
 and
 [`remote.pushDefault`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-remotepushDefault),
 and also
 [`push.default`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-pushdefault).
 If `push.default` is "simple" (which is the git default) or "upstream",
-it will also honor a `branch.`<name>`.merge` configuration (unless the
+it will also honor a `branch.<name>.merge` configuration (unless the
 remote has a push Refspec, which takes precedence).
 
 The command newly shows a dialog to configure the push if the git
@@ -146,9 +146,9 @@ configuration for pushing is incomplete or ambiguous. It also shows a
 warning dialog when the git configuration would result in more than one
 branch being pushed.
 
-The *Push to Upstream* command corresponds to a simple **`git push`** on
+The *Push to Upstream* command corresponds to a simple `git push` on
 the command-line. To perform the equivalent of
-**`git push `<remote>` `<branch>**, use the *Push Branch...* command.
+`git push <remote> <branch>`, use the *Push Branch...* command.
 
 ## SSH Agent Support
 
