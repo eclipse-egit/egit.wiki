@@ -10,7 +10,7 @@ IDE.
 
 EGit 5.3.0 can sign commits with GPG.
 
-![](New_and_Noteworthy/images/egit-commit-sign.png "egit-commit-sign.png")
+![](New_and_Noteworthy/images/Egit-commit-sign.png "Egit-commit-sign.png")
 
 The new icon in the upper right will allow you to toggle commit signing
 on or off. The default is read from the Git configuration. If the config
