@@ -158,20 +158,18 @@ be made each time a merge editor is opened.
 Best results are usually obtained with this new setting, or sometimes
 with "Last HEAD (unmerged)".
 
-|                                                                        |                                                               |
-|------------------------------------------------------------------------|---------------------------------------------------------------|
-| <figure>
- <img src="New_and_Noteworthy/images/EGit_5.12_Merged_Ours.png" title="EGit_5.12_Merged_Ours.png"
- width="420" alt="EGit_5.12_Merged_Ours.png" />
- <figcaption aria-hidden="true">EGit_5.12_Merged_Ours.png</figcaption>
- </figure>                                                               | <figure>
-                                                                          <img src="New_and_Noteworthy/images/EGit_5.12_Merge_Last_Head.png"
-                                                                          title="EGit_5.12_Merge_Last_Head.png" width="420"
-                                                                          alt="EGit_5.12_Merge_Last_Head.png" />
-                                                                          <figcaption
-                                                                          aria-hidden="true">EGit_5.12_Merge_Last_Head.png</figcaption>
-                                                                          </figure>                                                      |
-| With "Working Tree Pre-Merged to 'Ours'" as input                      | With "Last HEAD (unmerged)" as input                          |
+<table>
+<tr><td>
+<img src="New_and_Noteworthy/images/EGit_5.12_Merged_Ours.png" title="EGit_5.12_Merged_Ours.png" width="420" alt="EGit_5.12_Merged_Ours.png" />
+</td>
+<td>
+<img src="New_and_Noteworthy/images/EGit_5.12_Merge_Last_Head.png" title="EGit_5.12_Merge_Last_Head.png" width="420" alt="EGit_5.12_Merge_Last_Head.png" />
+</td></tr>
+<tr>
+<td>With "Working Tree Pre-Merged to 'Ours'" as input</td>
+<td>With "Last HEAD (unmerged)" as input</td>
+</tr>
+</table>
 
 As the "Last HEAD (unmerged)" version is just the version from commit
 **D**, all differences show up as changes. The user has to manually
