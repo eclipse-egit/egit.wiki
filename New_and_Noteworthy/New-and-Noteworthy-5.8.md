@@ -57,12 +57,12 @@ A filter expression can be either of
     the 10 most recent tags determined by the commit date of the commit
     they point to.
 
-If the user hits <return>, the filter pattern is saved. The filter is
+If the user hits `return`, the filter pattern is saved. The filter is
 persisted and will be re-applied when Eclipse is re-started. Different
 repositories can have different tag filters. A filter can be removed by
 clearing its filter expression: all tags will be shown again.
 
-<ESC> cancels the filter change.
+`ESC` cancels the filter change.
 
 ## Cloning
 
