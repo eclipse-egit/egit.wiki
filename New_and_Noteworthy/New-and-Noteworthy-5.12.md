@@ -187,7 +187,7 @@ and classes:
 
 - `org.eclipse.egit.core.info.GitInfo`: this accessor interface can be
     obtained via adaptation using
-    **`Adapters.adapt(`*`someObject`*`,`` ``GitInfo.class);`**. Via the
+    **`Adapters.adapt(`*`someObject`*`, GitInfo.class);`**. Via the
     interface, clients can determine the JGit `Repository` the item is
     in, its path within the repository, whether it is from the working
     tree, the git index, or a commit (and if so, which commit), and what
