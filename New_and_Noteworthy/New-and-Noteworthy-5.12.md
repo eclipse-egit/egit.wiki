@@ -95,14 +95,11 @@ We cherry-pick commit eb7a1ca (branch "side"; Change 2) onto HEAD
 (branch "master"; Change 0), which results in conflicts.
 
 <table>
-<tr><td><figure>
+<tr><td>
 <img src="New_and_Noteworthy/images/EGit_5.12_Cherrypick_All_Changes.png" title="EGit_5.12_Cherrypick_All_Changes.png" width="420"  alt="EGit_5.12_Cherrypick_All_Changes.png" />
-<figcaption aria-hidden="true">EGit_5.12_Cherrypick_All_Changes.png</figcaption>
-</figure>                                                                                                                                                            </td>
-<td><figure>
+</td>
+<td>
 <img src="New_and_Noteworthy/images/EGit_5.12_Cherrypick_Suppress_Changes.png" title="EGit_5.12_Cherrypick_Suppress_Changes.png" width="420" alt="EGit_5.12_Cherrypick_Suppress_Changes.png" />
-<figcaption aria-hidden="true">EGit_5.12_Cherrypick_Suppress_Changes.png</figcaption>
-</figure>
 </td></tr>
 <tr><td>"ours" is left, "theirs" is right, at the top the ancestor version. All changes are shown, including changes that come from change 1 that we did *not* cherry-pick.</td>
 <td>Changes that occur only between "ours" and the ancestor are hidden. The view is focused on only the changes contributed by change 2.</td>
