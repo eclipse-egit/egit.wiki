@@ -2622,7 +2622,7 @@ ff = only or mergeoptions = --ff-only : Refuse to merge and abort the merge oper
 When you start merge from the Team menu "Team \> Merge..." you can set
 the fast-forward, squash or no-commit merge options in the merge dialog:
 
-![<File:Egit-3.4-merge-options.png>](Egit-3.4-merge-options.png "File:Egit-3.4-merge-options.png")
+![Image:Egit-3.4-merge-options.png](images/Egit-3.4-merge-options.png "Image:Egit-3.4-merge-options.png")
 
 #### Possible merge results
 
