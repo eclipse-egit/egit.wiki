@@ -47,7 +47,9 @@ latest release (first line in bold)
 
 | Release Version | Release Date | p2 repository URL | browse p2 repository | download p2 repository |
 |-----------------|--------------|-------------------|----------------------|------------------------|
-| **6.8.0.202311291450-r** | 2023-12-06   | [<https://download.eclipse.org/egit/updates-6.8>](https://download.eclipse.org/egit/updates-6.8)     | [updates-6.8](https://www.eclipse.org/downloads/download.php?file=/egit/updates-6.8/&r=1)       | [6.8.0.202311291450-r](https://www.eclipse.org/downloads/download.php?file=/egit/updates-6.8/org.eclipse.egit.repository-6.8.0.202311291450-r.zip)      |
+| **6.10.0.202406032230-r** | 2024-06-12   | [<https://download.eclipse.org/egit/updates-6.10>](https://download.eclipse.org/egit/updates-6.10)     | [updates-6.10](https://www.eclipse.org/downloads/download.php?file=/egit/updates-6.10/&r=1)       | [6.10.0.202406032230-r](https://www.eclipse.org/downloads/download.php?file=/egit/updates-6.10/org.eclipse.egit.repository-6.10.0.202406032230-r.zip)      |
+| 6.9.0.202403050737-r | 2024-03-13   | [<https://download.eclipse.org/egit/updates-6.9>](https://download.eclipse.org/egit/updates-6.9)     | [updates-6.9](https://www.eclipse.org/downloads/download.php?file=/egit/updates-6.9/&r=1)       | [6.9.0.202403050737-r](https://www.eclipse.org/downloads/download.php?file=/egit/updates-6.9/org.eclipse.egit.repository-6.9.0.202403050737-r.zip)      |
+| 6.8.0.202311291450-r | 2023-12-06   | [<https://download.eclipse.org/egit/updates-6.8>](https://download.eclipse.org/egit/updates-6.8)     | [updates-6.8](https://www.eclipse.org/downloads/download.php?file=/egit/updates-6.8/&r=1)       | [6.8.0.202311291450-r](https://www.eclipse.org/downloads/download.php?file=/egit/updates-6.8/org.eclipse.egit.repository-6.8.0.202311291450-r.zip)      |
 | 6.7.0.202309021850-r | 2023-09-13   | [<https://download.eclipse.org/egit/updates-6.7>](https://download.eclipse.org/egit/updates-6.7)     | [updates-6.7](https://www.eclipse.org/downloads/download.php?file=/egit/updates-6.7/&r=1)       | [6.7.0.202309050840-r](https://www.eclipse.org/downloads/download.php?file=/egit/updates-6.7/org.eclipse.egit.repository-6.7.0.202309050840-r.zip)      |
 | 6.6.1.202309021850-r | 2023-09-03   | [<https://download.eclipse.org/egit/updates-6.6.1>](https://download.eclipse.org/egit/updates-6.6.1) | [updates-6.6.1](https://www.eclipse.org/downloads/download.php?file=/egit/updates-6.6.1/&r=1)   | [6.6.1.202309021850-r](https://www.eclipse.org/downloads/download.php?file=/egit/updates-6.6.1/org.eclipse.egit.repository-6.6.1.202309021850-r.zip)    |
 | 6.6.0.202305301015-r                                                 | 2023-06-14   | [<https://download.eclipse.org/egit/updates-6.6>](https://download.eclipse.org/egit/updates-6.6)     | [updates-6.6](https://www.eclipse.org/downloads/download.php?file=/egit/updates-6.6/&r=1)       | [6.6.0.202305301015-r](https://www.eclipse.org/downloads/download.php?file=/egit/updates-6.6/org.eclipse.egit.repository-6.6.0.202305301015-r.zip)      |
@@ -160,8 +162,8 @@ All release p2 repositories will be kept forever.
 
 | Version | target simultaneous release version | p2 repository URL | browse p2 repository |
 |---------|-------------------------------------|-------------------|----------------------|
-| **master** branch - 6.8.0-SNAPSHOT     | 2023-12 (4.30.0) | [<https://download.eclipse.org/egit/updates-nightly>](https://download.eclipse.org/egit/updates-nightly) | [updates-nightly](https://www.eclipse.org/downloads/download.php?file=/egit/updates-nightly/&r=1)               |
-| **stable-6.7** branch - 6.7.1-SNAPSHOT | 2023-09 (4.29.0) | [<https://download.eclipse.org/egit/updates-stable-nightly>](https://download.eclipse.org/egit/updates-stable-nightly) | [updates-stable-nightly](https://www.eclipse.org/downloads/download.php?file=/egit/updates-stable-nightly/&r=1) |
+| **master** branch - 7.0.0-SNAPSHOT     | 2024-09 (4.33.0) | [<https://download.eclipse.org/egit/updates-nightly>](https://download.eclipse.org/egit/updates-nightly) | [updates-nightly](https://www.eclipse.org/downloads/download.php?file=/egit/updates-nightly/&r=1)               |
+| **stable-6.10** branch - 6.10.1-SNAPSHOT | 2024-06 (4.32.0) | [<https://download.eclipse.org/egit/updates-stable-nightly>](https://download.eclipse.org/egit/updates-stable-nightly) | [updates-stable-nightly](https://www.eclipse.org/downloads/download.php?file=/egit/updates-stable-nightly/&r=1) |
 
 # Which versions of Eclipse does EGit target
 
@@ -175,6 +177,9 @@ dependencies which will in fact discontinue support for older releases.
 
 | EGit | Contained in release train | Supported Version of Eclipse |
 |------|----------------------------|------------------------------|
+| 7.0.0  | Eclipse 4.33 (2024-09) | Eclipse 4.28 + (2023-06) |
+| 6.10.0.202406032230-r  | Eclipse 4.32 (2024-06) | Eclipse 4.26 + (2022-12) |
+| 6.9.0.202403050737-r  | Eclipse 4.31 (2024-03) | Eclipse 4.26 + (2022-12) |
 | 6.8.0.202311291450-r  | Eclipse 4.30 (2023-12) | Eclipse 4.26 + (2022-12) |
 | 6.7.0.202309050840-r  | Eclipse 4.29 (2023-09) | Eclipse 4.26 + (2022-12) |
 | 6.6.1.202309021850-r  |                        | Eclipse 4.26 + (2022-12) |
@@ -255,8 +260,9 @@ dependencies which will in fact discontinue support for older releases.
 | 1.1.0.201109151100-r  | 3.7.1 (Indigo SR1)     | Eclipse 3.5.2+ (Galileo) |
 | 1.0.0.201106090707-r  | 3.7.0 (Indigo)         | Eclipse 3.5.2+ (Galileo) |
 
-**Required Java Version (BREE):**
+##Required Java Version (BREE):
 
+- Starting from EGit 7.0 the minimum supported BREE is Java 17.
 - Starting from EGit 6.0 the minimum supported BREE is Java 11.
 - Starting from EGit 4.6 the minimum supported BREE is Java 8 and
   Eclipse 3.x support discontinues.
@@ -265,14 +271,13 @@ dependencies which will in fact discontinue support for older releases.
   higher is recommended due to limitations in older Java versions.
 
 
-**Compatible version of Git:**
+##Compatible version of Git:
 Compatibility is on a feature by feature basis. Currently the major
 version related difference is in how Git handles file names with
 non-ASCII file names. Git for Windows 1.7.10 and later encodes filenames
 in UTF-8 which is compatible with JGit. Git on Mac, v1.7.12 can encode
 filenames in a way that is compatible with EGit and Git for Windows if
-core.precomposeunicode is set to true. However EGit on OS X does not
-handle Unicode well.
+core.precomposeunicode is set to true.
 
 # What are the main differences between original Git and JGit(EGit)?
 
