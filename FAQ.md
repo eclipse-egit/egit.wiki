@@ -23,10 +23,8 @@ JGit.
 
 You can find the latest changes for EGit and JGit below:
 
-- [New and Noteworthy for
-    EGit](https://wiki.eclipse.org/EGit/New_and_Noteworthy)
-- [New and Noteworthy for
-    JGit](https://wiki.eclipse.org/JGit/New_and_Noteworthy)
+- [New and Noteworthy for EGit](../New-and-Noteworthy)
+- [New and Noteworthy for JGit](https://github.com/eclipse-jgit/jgit/wiki/New-and-Noteworthy)
 
 # Where can I find older releases of EGit
 
