@@ -2,6 +2,9 @@ What's new ?
 
 | Release                       | Date         |
 |-------------------------------|--------------|
+| [7.0](New-and-Noteworthy-7.0) | 2024-09-11   |
+| 6.10 | |
+| 6.9 | |
 | [6.8](New-and-Noteworthy-6.8) | 2023-12-06   |
 | [6.7](New-and-Noteworthy-6.7) | 2023-09-13   |
 | [6.6](New-and-Noteworthy-6.6) | 2023-06-14   |
