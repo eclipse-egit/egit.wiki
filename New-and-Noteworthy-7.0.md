@@ -6,7 +6,7 @@ EGit 7.0 requires Java 17 at run-time. Eclipse Platform has been requiring Java 
 
 ## X.509 signatures
 
-EGit 7.0 supports X.509 signatures on commits and tags if an external GPG is used. (This can be configured at "Version Control (Team)&rarr;Git&rarr;Committing.)
+EGit 7.0 supports X.509 signatures on commits and tags if an external GPG is used. (This can be configured at "Version Control (Team)&rarr;Git&rarr;Committing.")
 
 # Contributors
 
