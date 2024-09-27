@@ -10,6 +10,6 @@ EGit 7.0 supports X.509 signatures on commits and tags if an external GPG is use
 
 # Contributors
 
-The following TBD developers worked on this release:
+The following 2 developers worked on this release:
 
-TBD: List of contributors
+* Matthias Sohn, Thomas Wolf
