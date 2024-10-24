@@ -1444,46 +1444,27 @@ more information.
 
 ## Copyright
 
-When contributing patches, you have to update the copyright section at
-the beginning of the file if there is one. Please follow the style that
-is already present in the file. Some examples follow.
-
-When there is only one copyright present (from a person or a company),
-like this:
+Copyright statements take the form
 
 ```java
-Copyright (C) 2010, 2011 Some Name <some@example.org>
+Copyright (c) {year} {owner}.
 ```
 
-Change it like this (notice the updated year):
+The {year} is the year in which the content was created (e.g. “2004”).
 
-```java
-Copyright (C) 2010, YEAR Some Name <some@example.org> and others.
-```
+The {owner} is the name of the copyright holder. If the content is subsequently
+modified and appended to by other copyright owners, the words "and others" are
+typically appended. So for example: "XYZ Corp." or "XYZ Corp. and others". The
+words "and others" are used to avoid having to list every copyright owner and
+because often, most of the content in the file was contributed by the initial
+copyright owner with subsequent modifications by others being smaller.
+However, especially if the number of copyright owners is small (e.g. two),
+they may all be listed in a single copyright statement (for example: 
+"XYZ Corp., John Smith, and ABC Enterprises."). Alternatively, additional
+copyright holders may be added by including multiple copyright statements.
 
-If there is a section `Contributors:` below the legal text and your
-change is more than a few lines, you can add your name there and
-optionally describe the change and link to a bug number. You can also
-start such a section if you contributed a significant change.
-
-When there are multiple copyright entries there, add yours as a separate
-line. So, given this:
-
-```java
-Copyright (C) 2010 Some Name <some@example.org>
-Copyright (C) 2011 Other Name <other@example.org>
-```
-
-Add another line:
-
-```java
-Copyright (C) 2010 Some Name <some@example.org>
-Copyright (C) 2011 Other Name <other@example.org>
-Copyright (C) YEAR Your Name <you@example.org>
-```
-
-For new files, copy one of the existing headers and start the copyright
-section with your name.
+For more details see the
+[Eclipse Project Handbook](https://www.eclipse.org/projects/handbook/#ip-copyright-headers).
 
 ## Test before submitting
 
