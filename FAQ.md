@@ -179,8 +179,8 @@ dependencies which will in fact discontinue support for older releases.
 
 | EGit | Contained in release train | Supported Version of Eclipse |
 |------|----------------------------|------------------------------|
-| 7.1.0  | Eclipse 4.34 (2024-12) | Eclipse 4.28 + (2023-06) |
-| 7.0.0  | Eclipse 4.33 (2024-09) | Eclipse 4.28 + (2023-06) |
+| 7.1.0.202411261347-r  | Eclipse 4.34 (2024-12) | Eclipse 4.28 + (2023-06) |
+| 7.0.0.202409031743-r  | Eclipse 4.33 (2024-09) | Eclipse 4.28 + (2023-06) |
 | 6.10.0.202406032230-r  | Eclipse 4.32 (2024-06) | Eclipse 4.26 + (2022-12) |
 | 6.9.0.202403050737-r  | Eclipse 4.31 (2024-03) | Eclipse 4.26 + (2022-12) |
 | 6.8.0.202311291450-r  | Eclipse 4.30 (2023-12) | Eclipse 4.26 + (2022-12) |
