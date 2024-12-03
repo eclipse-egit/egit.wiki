@@ -218,8 +218,8 @@ file which you can use as follows:
 
 ### Java Requirements
 
-Since 7.0 EGit and JGit have Java 17 and [Eclipse Platform 4.26
-(2024-09)](FAQ#Which-versions-of-Eclipse-does-EGit-target)
+Since 7.0 EGit and JGit have Java 17 and [Eclipse Platform 4.28
+(2023-06)](FAQ#Which-versions-of-Eclipse-does-EGit-target)
 as minimum requirements, so dependencies to newer Java and platform
 versions must be avoided.
 
