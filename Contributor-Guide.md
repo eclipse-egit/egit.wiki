@@ -218,6 +218,11 @@ file which you can use as follows:
 
 ### Java Requirements
 
+Since 7.0 EGit and JGit have Java 17 and [Eclipse Platform 4.26
+(2024-09)](FAQ#Which-versions-of-Eclipse-does-EGit-target)
+as minimum requirements, so dependencies to newer Java and platform
+versions must be avoided.
+
 Since 6.0 EGit and JGit have Java 11 and [Eclipse Platform 4.17
 (2020-09)](FAQ#Which-versions-of-Eclipse-does-EGit-target)
 as minimum requirements, so dependencies to newer Java and platform
@@ -226,12 +231,12 @@ versions must be avoided.
 We are using *API Tools Environment Descriptions* (see changes for
 [JGit](https://eclipse.gerrithub.io/c/eclipse-jgit/jgit/+/4785) and
 [EGit](https://eclipse.gerrithub.io/c/eclipse-egit/egit/+/4365)) to
-facilitate detecting code which isn't working on Java 11. If you
+facilitate detecting code which isn't working on Java 17. If you
 followed the instructions in the *Tools* section above, the necessary
 descriptions should already be installed. Otherwise install *API Tools
 Environment Descriptions* from the release train repository, see
 [Installing Execution Environment
-Descriptions](Execution_Environments#Installing_Execution_Environment_Descriptions "wikilink").
+Descriptions](https://github.com/eclipse-pde/eclipse.pde/blob/master/docs/Execution_Environments.md).
 
 ### Dependencies
 
