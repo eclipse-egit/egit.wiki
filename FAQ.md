@@ -164,8 +164,8 @@ All release p2 repositories will be kept forever.
 
 | Version | target simultaneous release version | p2 repository URL | browse p2 repository |
 |---------|-------------------------------------|-------------------|----------------------|
-| **master** branch - 7.0.0-SNAPSHOT     | 2024-09 (4.33.0) | [https://download.eclipse.org/egit/updates-nightly](https://download.eclipse.org/egit/updates-nightly) | [updates-nightly](https://www.eclipse.org/downloads/download.php?file=/egit/updates-nightly/&r=1)               |
-| **stable-6.10** branch - 6.10.1-SNAPSHOT | 2024-06 (4.32.0) | [https://download.eclipse.org/egit/updates-stable-nightly](https://download.eclipse.org/egit/updates-stable-nightly) | [updates-stable-nightly](https://www.eclipse.org/downloads/download.php?file=/egit/updates-stable-nightly/&r=1) |
+| **master** branch - 7.2.0-SNAPSHOT     | 2025-03 (4.35.0) | [https://download.eclipse.org/egit/updates-nightly](https://download.eclipse.org/egit/updates-nightly) | [updates-nightly](https://www.eclipse.org/downloads/download.php?file=/egit/updates-nightly/&r=1)               |
+| **stable-7.1** branch - 7.1.1-SNAPSHOT | 2024-12 (4.34.0) | [https://download.eclipse.org/egit/updates-stable-nightly](https://download.eclipse.org/egit/updates-stable-nightly) | [updates-stable-nightly](https://www.eclipse.org/downloads/download.php?file=/egit/updates-stable-nightly/&r=1) |
 
 # Which versions of Eclipse does EGit target
 
