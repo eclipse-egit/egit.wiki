@@ -1346,6 +1346,13 @@ circumstances[1](https://gerrit-review.googlesource.com/c/gerrit/+/61701/).
   removed
 - method parameters: similar to local variables
 
+### Null type annotations
+
+We use
+[Eclipse JDT null check analysis](https://help.eclipse.org/latest/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Ftasks%2Ftask-using_null_type_annotations.htm)
+with null annotations in package `org.eclipse.jgit.annotations` in method signatures
+to help avoiding NullPointerExceptions.
+
 ## Commit message guidelines
 
 - The **commit message subject** should fit on one line, try to keep it
