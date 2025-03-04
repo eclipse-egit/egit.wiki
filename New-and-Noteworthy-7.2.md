@@ -11,7 +11,7 @@ Find the complete list of changes in the [Release Notes](https://projects.eclips
 
 # Contributors
 
-The following 3 developers worked on this release:
+The following 4 developers worked on this release:
 
 * Dirk Baumann,
 Matthias Sohn,
