@@ -4,7 +4,7 @@ EGit 7.4.0 requires Eclipse 2025-06 (4.36) or newer.
 
 ## Features
 
-- [egit-97](https://github.com/eclipse-egit/egit/issues/97) The toolbar of the commit message view/dialog is extensible now. Usage is explained in the javadoc of the new API interface [`CommitContext`](https://github.com/eclipse-egit/egit/blob/master/org.eclipse.egit.ui/src/org/eclipse/egit/ui/commit/CommitContext.java#L19).
+- [egit-97](https://github.com/eclipse-egit/egit/issues/97) The toolbar of the commit message view/dialog is extensible now. Usage is explained in the javadoc of the new API [`CommitContext`](https://github.com/eclipse-egit/egit/blob/master/org.eclipse.egit.ui/src/org/eclipse/egit/ui/commit/CommitContext.java#L19).
 
 ## Other changes
 
