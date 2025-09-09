@@ -2,6 +2,7 @@ What's new ?
 
 | Release                       | Date         |
 |-------------------------------|--------------|
+| [7.4](New-and-Noteworthy-7.4) | 2025-09-10   |
 | 7.3 | |
 | [7.2](New-and-Noteworthy-7.2) | 2025-03-12   |
 | [7.1](New-and-Noteworthy-7.1) | 2024-12-04   |
