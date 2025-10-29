@@ -45,7 +45,10 @@ latest release (first line in bold)
 
 | Release Version | Release Date | p2 repository URL | download p2 repository |
 |-----------------|--------------|-------------------|------------------------|
-| **7.1.0.202411261347-r** | **2024-12-04**   | [**https://download.eclipse.org/egit/updates-7.1**](https://download.eclipse.org/egit/updates-7.1) | [**7.1.0.202411261347-r**](https://www.eclipse.org/downloads/download.php?file=/egit/updates7.1/org.eclipse.egit.repository-7.1.0.202411261347-r.zip)      |
+| **7.4.0.202509020913-r** | **2025-09-10**   | [**https://download.eclipse.org/egit/updates-7.4**](https://download.eclipse.org/egit/updates-7.4) | [**7.4.0.202509020913-r**](https://www.eclipse.org/downloads/download.php?file=/egit/updates7.4/org.eclipse.egit.repository-7.4.0.202509020913-r.zip)      |
+| 7.3.0.202506031305-r | 2025-06-11   | [https://download.eclipse.org/egit/updates-7.3](https://download.eclipse.org/egit/updates-7.3) | [7.3.0.202506031305-r](https://www.eclipse.org/downloads/download.php?file=/egit/updates7.3/org.eclipse.egit.repository-7.3.0.202506031305-r.zip)      |
+| 7.2.0.202503040940-r | 2025-03-12   | [https://download.eclipse.org/egit/updates-7.2](https://download.eclipse.org/egit/updates-7.2) | [7.2.0.202503040940-r](https://www.eclipse.org/downloads/download.php?file=/egit/updates7.2/org.eclipse.egit.repository-7.2.0.202503040940-r.zip)      |
+| 7.1.0.202411261347-r | 2024-12-04   | [https://download.eclipse.org/egit/updates-7.1](https://download.eclipse.org/egit/updates-7.1) | [7.1.0.202411261347-r](https://www.eclipse.org/downloads/download.php?file=/egit/updates7.1/org.eclipse.egit.repository-7.1.0.202411261347-r.zip)      |
 | 7.0.0.202409031743-r | 2024-09-11   | [https://download.eclipse.org/egit/updates-7.0](https://download.eclipse.org/egit/updates-7.0)     | [7.0.0.202409031743-r](https://www.eclipse.org/downloads/download.php?file=/egit/updates7.0/org.eclipse.egit.repository-7.0.0.202409031743-r.zip)      |
 | 6.10.0.202406032230-r | 2024-06-12   | [https://download.eclipse.org/egit/updates-6.10](https://download.eclipse.org/egit/updates-6.10)  | [6.10.0.202406032230-r](https://www.eclipse.org/downloads/download.php?file=/egit/updates-6.10/org.eclipse.egit.repository-6.10.0.202406032230-r.zip)      |
 | 6.9.0.202403050737-r | 2024-03-13   | [https://archive.eclipse.org/egit/updates-6.9](https://archive.eclipse.org/egit/updates-6.9)     | [6.9.0.202403050737-r](https://www.eclipse.org/downloads/download.php?file=/egit/updates-6.9/org.eclipse.egit.repository-6.9.0.202403050737-r.zip)      |
@@ -155,6 +158,8 @@ Since 3.0 P2 repositories are also deployed to repo.eclipse.org:
 
 - [CVE-2023-4759](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-4759)
   is fixed in JGit 6.6.1 and 6.7.0, included in EGit 6.6.1 and 6.7.0.
+- [CVE-2025-4949](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-4949)
+  is fixed in JGit 5.13.4, 6.10.1, 7.0.1, 7.1.1, 7.2.1, and from 7.3.0 onwards.
 
 ## Retention Policy
 
@@ -164,8 +169,8 @@ All release p2 repositories will be kept forever.
 
 | Version | target simultaneous release version | p2 repository URL | browse p2 repository |
 |---------|-------------------------------------|-------------------|----------------------|
-| **master** branch - 7.2.0-SNAPSHOT     | 2025-03 (4.35.0) | [https://download.eclipse.org/egit/updates-nightly](https://download.eclipse.org/egit/updates-nightly) | [updates-nightly](https://www.eclipse.org/downloads/download.php?file=/egit/updates-nightly/&r=1)               |
-| **stable-7.1** branch - 7.1.1-SNAPSHOT | 2024-12 (4.34.0) | [https://download.eclipse.org/egit/updates-stable-nightly](https://download.eclipse.org/egit/updates-stable-nightly) | [updates-stable-nightly](https://www.eclipse.org/downloads/download.php?file=/egit/updates-stable-nightly/&r=1) |
+| **master** branch - 7.5.0-SNAPSHOT     | 2025-12 (4.38.0) | [https://download.eclipse.org/egit/updates-nightly](https://download.eclipse.org/egit/updates-nightly) | [updates-nightly](https://www.eclipse.org/downloads/download.php?file=/egit/updates-nightly/&r=1)               |
+| **stable-7.4** branch - 7.4.1-SNAPSHOT | 2025-09 (4.37.0) | [https://download.eclipse.org/egit/updates-stable-nightly](https://download.eclipse.org/egit/updates-stable-nightly) | [updates-stable-nightly](https://www.eclipse.org/downloads/download.php?file=/egit/updates-stable-nightly/&r=1) |
 
 # Which versions of Eclipse does EGit target
 
@@ -179,20 +184,23 @@ dependencies which will in fact discontinue support for older releases.
 
 | EGit | Contained in release train | Supported Version of Eclipse |
 |------|----------------------------|------------------------------|
+| 7.4.0.202509020913-r  | Eclipse 4.37 (2025-09) | Eclipse **4.36** + (2025-06) |
+| 7.3.0.202506031305-r  | Eclipse 4.36 (2025-06) | Eclipse 4.28 + (2023-06) |
+| 7.2.0.202503040940-r  | Eclipse 4.35 (2025-03) | Eclipse 4.28 + (2023-06) |
 | 7.1.0.202411261347-r  | Eclipse 4.34 (2024-12) | Eclipse 4.28 + (2023-06) |
-| 7.0.0.202409031743-r  | Eclipse 4.33 (2024-09) | Eclipse 4.28 + (2023-06) |
+| 7.0.0.202409031743-r  | Eclipse 4.33 (2024-09) | Eclipse **4.28** + (2023-06) |
 | 6.10.0.202406032230-r  | Eclipse 4.32 (2024-06) | Eclipse 4.26 + (2022-12) |
 | 6.9.0.202403050737-r  | Eclipse 4.31 (2024-03) | Eclipse 4.26 + (2022-12) |
 | 6.8.0.202311291450-r  | Eclipse 4.30 (2023-12) | Eclipse 4.26 + (2022-12) |
 | 6.7.0.202309050840-r  | Eclipse 4.29 (2023-09) | Eclipse 4.26 + (2022-12) |
 | 6.6.1.202309021850-r  |                        | Eclipse 4.26 + (2022-12) |
-| 6.6.0.202305301015-r  | Eclipse 4.28 (2023-06) | Eclipse 4.26 + (2022-12) |
+| 6.6.0.202305301015-r  | Eclipse 4.28 (2023-06) | Eclipse **4.26** + (2022-12) |
 | 6.5.0.202303070854-r  | Eclipse 4.27 (2023-03) | Eclipse 4.17 + (2020-09) |
 | 6.4.0.202211300538-r  | Eclipse 4.26 (2022-12) | Eclipse 4.17 + (2020-09) |
 | 6.3.0.202209071007-r  | Eclipse 4.25 (2022-09) | Eclipse 4.17 + (2020-09) |
 | 6.2.0.202206071550-r  | Eclipse 4.24 (2022-06) | Eclipse 4.17 + (2020-09) |
 | 6.1.0.202203080745-r  | Eclipse 4.23 (2022-03) | Eclipse 4.17 + (2020-09) |
-| 6.0.0.202111291000-r  | Eclipse 4.22 (2021-12) | Eclipse 4.17 + (2020-09) |
+| 6.0.0.202111291000-r  | Eclipse 4.22 (2021-12) | Eclipse **4.17** + (2020-09) |
 | 5.13.0.202109080827-r | Eclipse 4.21 (2021-09) | Eclipse 4.6 + (Neon)     |
 | 5.12.0.202106070339-r | Eclipse 4.20 (2021-06) | Eclipse 4.6 + (Neon)     |
 | 5.11.1.202105131744-r |                        | Eclipse 4.6 + (Neon)     |
@@ -208,10 +216,10 @@ dependencies which will in fact discontinue support for older releases.
 | 5.5.0.201909110433-r  | Eclipse 4.13 (2019-09) | Eclipse 4.6 + (Neon)     |
 | 5.4.2.201908231537-r  |                        | Eclipse 4.6 + (Neon)     |
 | 5.4.0.201906121030-r  | Eclipse 4.12 (2019-06) | Eclipse 4.6 + (Neon)     |
-| 5.3.0.201903130848-r  | Eclipse 4.11 (2019-03) | Eclipse 4.6 + (Neon)     |
+| 5.3.0.201903130848-r  | Eclipse 4.11 (2019-03) | Eclipse **4.6** + (Neon)     |
 | 5.2.0.201812061821-r  | Eclipse 4.10 (2018-12) | Eclipse 4.5 + (Mars)     |
 | 5.1.1.201809181055-r  |                        | Eclipse 4.5 + (Mars)     |
-| 5.1.0.201809111528-r  | Eclipse 4.9 (2018-09)  | Eclipse 4.5 + (Mars)     |
+| 5.1.0.201809111528-r  | Eclipse 4.9 (2018-09)  | Eclipse **4.5** + (Mars)     |
 | 5.0.3.201809091024-r  |                        | Eclipse 4.4 + (Luna)     |
 | 5.0.2.201807311906-r  |                        | Eclipse 4.4 + (Luna)     |
 | 5.0.1.201806211838-r  |                        | Eclipse 4.4 + (Luna)     |
