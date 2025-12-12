@@ -28,6 +28,7 @@
   - [Creating a release](#creating-a-release)
     - [Release Notes](#release-notes)
     - [New and Noteworthy](#new-and-noteworthy)
+    - [Publish to Maven Central](#publish-maven-central)
   - [Contribution to Release Train](#contribution-to-release-train)
 - [Documentation](#documentation)
   - [JGit](#jgit-2)
@@ -684,6 +685,10 @@ Noteworthy page
 
 - [JGit New and Noteworthy](https://github.com/eclipse-jgit/jgit/wiki/New-and-Noteworthy)
 - [EGit New and Noteworthy](https://wiki.eclipse.org/EGit/New_and_Noteworthy)
+
+### Publish to Maven Central
+
+Publishing a new JGit release to Maven Central is documented [here](https://github.com/eclipse-jgit/jgit/blob/master/tools/maven-central/README.md)
 
 ## Contribution to Release Train
 
