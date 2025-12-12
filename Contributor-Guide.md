@@ -28,7 +28,7 @@
   - [Creating a release](#creating-a-release)
     - [Release Notes](#release-notes)
     - [New and Noteworthy](#new-and-noteworthy)
-    - [Publish to Maven Central](#publish-maven-central)
+    - [Publish to Maven Central](#publish-to-maven-central)
   - [Contribution to Release Train](#contribution-to-release-train)
 - [Documentation](#documentation)
   - [JGit](#jgit-2)
