@@ -161,10 +161,6 @@ You can browse the repositories on their GitHub mirrors:
 [EGit](https://github.com/eclipse-egit/egit),
 [JGit](https://github.com/eclipse-jgit/jgit)
 
-or using the Gerrit gitiles plugin:
-[EGit](https://eclipse.gerrithub.io/plugins/gitiles/eclipse-egit/egit/),
-[JGit](https://eclipse.gerrithub.io/plugins/gitiles/eclipse-jgit/jgit/).
-
 ### Repositories
 
 To develop EGit, the EGit and JGit repositories are needed, the others
