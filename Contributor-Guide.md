@@ -178,7 +178,7 @@ developed. It contains the code for the UI and Eclipse integration.
 #### JGit
 
 ```
-git https://eclipse.gerrithub.io/eclipse-jgit/jgit.git
+git clone https://eclipse.gerrithub.io/eclipse-jgit/jgit.git
 ```
 
 This is the Java implementation of Git used by EGit, for working with
