@@ -168,21 +168,23 @@ are optional. To develop JGit, only JGit is needed.
 
 #### EGit
 
-URL: <https://eclipse.gerrithub.io/eclipse-egit/egit.git>
+```
+git clone https://eclipse.gerrithub.io/eclipse-egit/egit.git
+```
 
 This is the Git integration for Eclipse IDE, where the standard EGit feature is
 developed. It contains the code for the UI and Eclipse integration.
 
 #### JGit
 
-URL: <https://eclipse.gerrithub.io/eclipse-jgit/jgit.git>
+```
+git https://eclipse.gerrithub.io/eclipse-jgit/jgit.git
+```
 
 This is the Java implementation of Git used by EGit, for working with
 Git repositories.
 
 #### EGit GitHub Integration
-
-URL: <https://eclipse.gerrithub.io/eclipse-egit/egit-github.git>
 
 **Moved to Mylyn:** EGit also provided tools for integrating with GitHub
 and Mylyn tasks. They were moved to Mylyn in Eclipse 2023-06, see
