@@ -582,6 +582,16 @@ bazelisk test --runs_per_test=3 <test target>
 bazelisk build --java_toolchain //tools:error_prone_warnings_toolchain :all
 ```
 
+### Updating dependencies
+
+Since [change 1230731](https://eclipse.gerrithub.io/c/eclipse-jgit/jgit/+/1230731)
+the `MODULE.bazel.lock` file needs to be explicitly updated when updating
+dependencies in `MODULE.bazel`. To update the lockfile explicitly, run:
+
+```bash
+  bazelisk mod deps --lockfile_mode=update
+```
+
 Note that the Bazel build does not yet support building JGit OSGi
 bundles, Eclipse features and the p2 repository which are required to
 install JGit in Eclipse.
