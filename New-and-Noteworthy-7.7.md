@@ -15,6 +15,6 @@ Find the complete list of changes in the [Release Notes](https://projects.eclips
 
 # Contributors
 
-The following ? developers worked on this release:
+The following 5 developers worked on this release:
 
 *  Federico Jeanne, Heiko Klare, Lars Vogel, Matthias Sohn, Thomas Wolf
