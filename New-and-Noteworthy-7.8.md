@@ -5,8 +5,8 @@ EGit 7.8.0 requires Eclipse 2025-06 (4.36) or newer.
 ## Usability Improvements
 
 - [#204](https://github.com/eclipse-egit/egit/issues/204) Enable Pull for mixed selections containing at least one Git repository
-- [#185](https://github.com/eclipse-egit/egit/issues/185) Add menu item for 'simple fetch' for each remote to Remote submenu
-- Add Close Projects Outside Repository command
+- [#185](https://github.com/eclipse-egit/egit/issues/185) Add menu item for "simple fetch" for each remote to Remote submenu
+- Add "Close Projects Outside Repository" command
 - Staging View: open the submodule's repository on double-click
 - Add batch project open/close commands in Git Repositories view
 - [#167](https://github.com/eclipse-egit/egit/issues/167) GenerateHistoryJob: update the UI even if not all commits are fetched
