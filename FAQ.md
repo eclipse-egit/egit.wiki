@@ -45,7 +45,10 @@ latest release (first line in bold)
 
 | Release Version | Release Date | p2 repository URL | download p2 repository |
 |-----------------|--------------|-------------------|------------------------|
-| **7.6.0.202603022253-r** | **2026-03-11**   | [**https://download.eclipse.org/egit/updates-7.6**](https://download.eclipse.org/egit/updates-7.6) | [**7.6.0.202603022253-r**](https://www.eclipse.org/downloads/download.php?file=/egit/updates7.6/org.eclipse.egit.repository-7.6.0.202603022253-r.zip)      |
+| **7.8.0.202609011348-r** | **2026-09-09**   | [**https://download.eclipse.org/egit/updates-7.8**](https://download.eclipse.org/egit/updates-7.8) | [**7.8.0.202609011348-r**](https://www.eclipse.org/downloads/download.php?file=/egit/updates7.8/org.eclipse.egit.repository-7.8.0.202609011348-r.zip)      |
+| 7.7.1.202607240634-r | 2026-07-24 | [https://download.eclipse.org/egit/updates-7.7.1](https://download.eclipse.org/egit/updates-7.7.1) | [7.7.1.202607240634-r](https://www.eclipse.org/downloads/download.php?file=/egit/updates7.7.1/org.eclipse.egit.repository-7.7.1.202607240634-r.zip)      |
+| 7.7.0.202606012155-r | 2026-06-10   | [https://download.eclipse.org/egit/updates-7.7](https://download.eclipse.org/egit/updates-7.7) | [7.7.0.202606012155-r](https://www.eclipse.org/downloads/download.php?file=/egit/updates7.7/org.eclipse.egit.repository-7.7.0.2202606012155-r.zip)      |
+| 7.6.0.202603022253-r | 2026-03-11   | [https://download.eclipse.org/egit/updates-7.6](https://download.eclipse.org/egit/updates-7.6) | [7.6.0.202603022253-r](https://www.eclipse.org/downloads/download.php?file=/egit/updates7.6/org.eclipse.egit.repository-7.6.0.202603022253-r.zip)      |
 | 7.5.0.202512021534-r | 2025-12-10   | [https://download.eclipse.org/egit/updates-7.5](https://download.eclipse.org/egit/updates-7.5) | [7.5.0.202512021534-r](https://www.eclipse.org/downloads/download.php?file=/egit/updates7.5/org.eclipse.egit.repository-7.5.0.202512021534-r.zip)      |
 | 7.4.0.202509020913-r | 2025-09-10   | [https://download.eclipse.org/egit/updates-7.4](https://download.eclipse.org/egit/updates-7.4) | [7.4.0.202509020913-r](https://www.eclipse.org/downloads/download.php?file=/egit/updates7.4/org.eclipse.egit.repository-7.4.0.202509020913-r.zip)      |
 | 7.3.0.202506031305-r | 2025-06-11   | [https://download.eclipse.org/egit/updates-7.3](https://download.eclipse.org/egit/updates-7.3) | [7.3.0.202506031305-r](https://www.eclipse.org/downloads/download.php?file=/egit/updates7.3/org.eclipse.egit.repository-7.3.0.202506031305-r.zip)      |
@@ -171,8 +174,8 @@ All release p2 repositories will be kept forever.
 
 | Version | target simultaneous release version | p2 repository URL | browse p2 repository |
 |---------|-------------------------------------|-------------------|----------------------|
-| **master** branch - 7.7.0-SNAPSHOT     | 2026-06 (4.40.0) | [https://download.eclipse.org/egit/updates-nightly](https://download.eclipse.org/egit/updates-nightly) | [updates-nightly](https://www.eclipse.org/downloads/download.php?file=/egit/updates-nightly/&r=1)               |
-| **stable-7.6** branch - 7.6.1-SNAPSHOT | 2026-03 (4.39.0) | [https://download.eclipse.org/egit/updates-stable-nightly](https://download.eclipse.org/egit/updates-stable-nightly) | [updates-stable-nightly](https://www.eclipse.org/downloads/download.php?file=/egit/updates-stable-nightly/&r=1) |
+| **master** branch - 8.0.0-SNAPSHOT     | 2026-12 (4.42.0) | [https://download.eclipse.org/egit/updates-nightly](https://download.eclipse.org/egit/updates-nightly) | [updates-nightly](https://www.eclipse.org/downloads/download.php?file=/egit/updates-nightly/&r=1)               |
+| **stable-7.8** branch - 7.8.1-SNAPSHOT | 2026-09 (4.41.0) | [https://download.eclipse.org/egit/updates-stable-nightly](https://download.eclipse.org/egit/updates-stable-nightly) | [updates-stable-nightly](https://www.eclipse.org/downloads/download.php?file=/egit/updates-stable-nightly/&r=1) |
 
 # Which versions of Eclipse does EGit target
 
@@ -186,6 +189,10 @@ dependencies which will in fact discontinue support for older releases.
 
 | EGit | Contained in release train | Supported Version of Eclipse |
 |------|----------------------------|------------------------------|
+| 8.0.0 (upcoming) | Eclipse 4.42 (2026-12) | Eclipse **4.41** + (2026-09) |
+| 7.8.0.202603022253-r  | Eclipse 4.41 (2026-09) | Eclipse 4.36 + (2025-06) |
+| 7.7.1.202607240634-r  |                        | Eclipse 4.36 + (2025-06) |
+| 7.7.0.202603022253-r  | Eclipse 4.40 (2026-06) | Eclipse 4.36 + (2025-06) |
 | 7.6.0.202603022253-r  | Eclipse 4.39 (2026-03) | Eclipse 4.36 + (2025-06) |
 | 7.5.0.202512021534-r  | Eclipse 4.38 (2025-12) | Eclipse 4.36 + (2025-06) |
 | 7.4.0.202509020913-r  | Eclipse 4.37 (2025-09) | Eclipse **4.36** + (2025-06) |
@@ -277,6 +284,7 @@ dependencies which will in fact discontinue support for older releases.
 
 ## Required Java Version (BREE):
 
+- Starting from EGit 8.0 the minimum supported BREE is Java 25.
 - Starting from EGit 7.0 the minimum supported BREE is Java 17.
 - Starting from EGit 6.0 the minimum supported BREE is Java 11.
 - Starting from EGit 4.6 the minimum supported BREE is Java 8 and
