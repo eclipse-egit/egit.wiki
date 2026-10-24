@@ -217,6 +217,11 @@ file which you can use as follows:
 
 ### Java Requirements
 
+As of 8.0 EGit and JGit require at least Java 25. Since pre-built
+Eclipses prior to Eclipse 2026-09 (4.41) were shipped with Java 21
+JVMs, EGit newly requires [Eclipse Platform 4.41
+(2026-09)](FAQ#Which-versions-of-Eclipse-does-EGit-target) at least.
+
 Since 7.0 EGit and JGit have Java 17 and [Eclipse Platform 4.28
 (2023-06)](FAQ#Which-versions-of-Eclipse-does-EGit-target)
 as minimum requirements, so dependencies to newer Java and platform
@@ -297,6 +302,7 @@ provided by the Eclipse foundation.
 
 Prerequisites for the Maven build are
 
+- since 8.0, Java 25 and at least Maven 3.9.9. Uses Tycho 5.
 - since 6.7
   [(#201773)](https://eclipse.gerrithub.io/c/eclipse-jgit/jgit/+/201773)
   Java 17, still compiled for Java 11, required by Tycho 4.0 used to
@@ -376,6 +382,8 @@ Also include a definition for a Java 11 toolchain as shown above.
   require a Java 11 toolchain definition for running the tests.
 - EGit versions \>= 6.6.0 require at least Java 17 to build, and
   require a Java 11 toolchain definition for running the tests.
+- EGit versions \>= 8.0.0 require at least Java 25 to build, and
+  require a Java 25 toolchain definition for running the tests.
 
 - JGit versions \< 6.0.0 with maven require running maven with Java
   1.8 in all cases.
@@ -383,6 +391,8 @@ Also include a definition for a Java 11 toolchain as shown above.
   compiling with at least Java 11.
 - JGit versions \>= 6.6.0 with maven require running maven with at
   least Java 17.
+- JGit versions \>= 8.0.0 with maven require running maven with at
+  least Java 25.
 
 - Due to a [limitation of Tycho](https://wiki.eclipse.org/Tycho/How_Tos/Dependency_on_pom-first_artifacts)
   it is not possible to mix pom-first and manifest-first builds in the
@@ -413,11 +423,6 @@ the path and local Maven repository at \~/.m2/repository):
 
 [~/src/egit] $ mvn clean install
 [INFO] Scanning for projects...
-
-[~/src/jgit] $ cd ../egit-github
-
-[~/src/egit-github] $ mvn clean install
-[INFO] Scanning for projects...
 ```
 
 The EGit build uses the JGit p2 repository to resolve jgit dependencies.
@@ -429,13 +434,6 @@ to the jgit p2 repository has to be injected via system property:
 [~/src/egit] $ mvn clean install -Djgit-site=`path/to/jgit/org.eclipse.jgit.packaging/org.eclipse.jgit.repository/target/repository
 ```
 
-in the same way you can configure a custom path for the build of
-egit-github to the egit p2 repository
-
-```bash
-[~/src/egit-github] $ mvn clean install -Degit-site=/path/to/egit/org.eclipse.egit.repository/target/repository
-```
-
 The Jenkins build uses (for SNAPSHOT builds):
 
 ```bash
@@ -444,10 +442,10 @@ The Jenkins build uses (for SNAPSHOT builds):
 
 If you wan to build EGit for a specific Eclipse platform use the
 corresponding EGit target platform. For instance, to build for Eclipse
-4.19 (2021-03), use the `egit-4.19` target platform:
+4.42 (2026-12), use the `egit-4.42` target platform:
 
 ```bash
-[~/src/egit] $ mvn -Dtarget-platform=egit-4.19 clean install`
+[~/src/egit] $ mvn -Dtarget-platform=egit-4.42 clean install`
 ```
 
 See the contents of bundle `org.eclipse.egit.target` for the available
@@ -458,9 +456,9 @@ Upon a successful build, a p2 update site should be generated inside
 the target platform has been downloaded from within Eclipse
 (Windows\>Preferences\>Plug-in Development\>Target Platform). The
 default target platform defined in the maven build is currently Eclipse
-4.26 (2022-12). If you skip setting the system property `target-platform`
-the target platform for Eclipse 4.26 will be used. EGit built with that
-target platform can run on any Eclipse \>= 4.26. If you choose a higher
+4.41 (2026-09). If you skip setting the system property `target-platform`
+the target platform for Eclipse 4.41 will be used. EGit built with that
+target platform can run on any Eclipse \>= 4.41. If you choose a higher
 target platform, the EGit produced may not run on Eclipses older than
 the target platform version.
 
