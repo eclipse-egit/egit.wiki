@@ -218,11 +218,11 @@ Find the complete list of changes in the [Release Notes](https://projects.eclips
 
 # Contributors
 
-The following developers authored changes in this release:
+The following developers authored changes in this release (listed alphabetically):
 
-Federico Jeanne,
-Florian Schwabe,
-Lars Vogel,
-Matthias Sohn,
-Robin Mennig,
-Thomas Wolf
+- Federico Jeanne
+- Robin Mennig,
+- Florian Schwabe,
+- Matthias Sohn,
+- Lars Vogel,
+- Thomas Wolf
