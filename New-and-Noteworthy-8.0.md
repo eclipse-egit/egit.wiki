@@ -221,8 +221,8 @@ Find the complete list of changes in the [Release Notes](https://projects.eclips
 The following developers authored changes in this release (listed alphabetically):
 
 - Federico Jeanne
-- Robin Mennig,
-- Florian Schwabe,
-- Matthias Sohn,
-- Lars Vogel,
+- Robin Mennig
+- Florian Schwabe
+- Matthias Sohn
+- Lars Vogel
 - Thomas Wolf
